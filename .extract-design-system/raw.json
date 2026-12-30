@@ -1,0 +1,1072 @@
+{
+  "url": "https://www.escapefromtarkov.com/",
+  "extractedAt": "2026-10-31T04:33:18.539Z",
+  "siteName": "www.escapefromtarkov.com",
+  "logo": {
+    "source": "img",
+    "url": "https://www.escapefromtarkov.com/build-eft-site/_nuxt/logo.WO0wViWU.webp",
+    "width": 110,
+    "height": 36,
+    "alt": "Escape from Tarkov",
+    "safeZone": {
+      "top": 0,
+      "right": 0,
+      "bottom": 0,
+      "left": 0
+    },
+    "background": "rgb(19, 20, 20)"
+  },
+  "favicons": [
+    {
+      "type": "icon",
+      "url": "https://www.escapefromtarkov.com/favicon.ico",
+      "sizes": null
+    },
+    {
+      "type": "apple-touch-icon",
+      "url": "https://www.escapefromtarkov.com/apple-touch-icon-57x57.png?v=kPPzp2moQ2",
+      "sizes": "57x57"
+    },
+    {
+      "type": "apple-touch-icon",
+      "url": "https://www.escapefromtarkov.com/apple-touch-icon-60x60.png?v=kPPzp2moQ2",
+      "sizes": "60x60"
+    },
+    {
+      "type": "apple-touch-icon",
+      "url": "https://www.escapefromtarkov.com/apple-touch-icon-72x72.png?v=kPPzp2moQ2",
+      "sizes": "72x72"
+    },
+    {
+      "type": "apple-touch-icon",
+      "url": "https://www.escapefromtarkov.com/apple-touch-icon-76x76.png?v=kPPzp2moQ2",
+      "sizes": "76x76"
+    },
+    {
+      "type": "apple-touch-icon",
+      "url": "https://www.escapefromtarkov.com/apple-touch-icon-114x114.png?v=kPPzp2moQ2",
+      "sizes": "114x114"
+    },
+    {
+      "type": "apple-touch-icon",
+      "url": "https://www.escapefromtarkov.com/apple-touch-icon-120x120.png?v=kPPzp2moQ2",
+      "sizes": "120x120"
+    },
+    {
+      "type": "apple-touch-icon",
+      "url": "https://www.escapefromtarkov.com/apple-touch-icon-144x144.png?v=kPPzp2moQ2",
+      "sizes": "144x144"
+    },
+    {
+      "type": "apple-touch-icon",
+      "url": "https://www.escapefromtarkov.com/apple-touch-icon-152x152.png?v=kPPzp2moQ2",
+      "sizes": "152x152"
+    },
+    {
+      "type": "apple-touch-icon",
+      "url": "https://www.escapefromtarkov.com/apple-touch-icon-180x180.png?v=kPPzp2moQ2",
+      "sizes": "180x180"
+    },
+    {
+      "type": "icon",
+      "url": "https://www.escapefromtarkov.com/favicon-32x32.png?v=kPPzp2moQ2",
+      "sizes": "32x32"
+    },
+    {
+      "type": "icon",
+      "url": "https://www.escapefromtarkov.com/android-chrome-192x192.png?v=kPPzp2moQ2",
+      "sizes": "192x192"
+    },
+    {
+      "type": "icon",
+      "url": "https://www.escapefromtarkov.com/favicon-96x96.png?v=kPPzp2moQ2",
+      "sizes": "96x96"
+    },
+    {
+      "type": "icon",
+      "url": "https://www.escapefromtarkov.com/favicon-16x16.png?v=kPPzp2moQ2",
+      "sizes": "16x16"
+    },
+    {
+      "type": "mask-icon",
+      "url": "https://www.escapefromtarkov.com/safari-pinned-tab.svg?v=kPPzp2moQ2",
+      "sizes": null
+    },
+    {
+      "type": "shortcut icon",
+      "url": "https://www.escapefromtarkov.com/favicon.ico?v=kPPzp2moQ2",
+      "sizes": null
+    },
+    {
+      "type": "apple-touch-icon",
+      "url": "https://www.escapefromtarkov.com/apple-touch-icon-57x57.png?v=kPPzp2moQ2",
+      "sizes": "57x57"
+    },
+    {
+      "type": "apple-touch-icon",
+      "url": "https://www.escapefromtarkov.com/apple-touch-icon-60x60.png?v=kPPzp2moQ2",
+      "sizes": "60x60"
+    },
+    {
+      "type": "apple-touch-icon",
+      "url": "https://www.escapefromtarkov.com/apple-touch-icon-72x72.png?v=kPPzp2moQ2",
+      "sizes": "72x72"
+    },
+    {
+      "type": "apple-touch-icon",
+      "url": "https://www.escapefromtarkov.com/apple-touch-icon-76x76.png?v=kPPzp2moQ2",
+      "sizes": "76x76"
+    },
+    {
+      "type": "apple-touch-icon",
+      "url": "https://www.escapefromtarkov.com/apple-touch-icon-114x114.png?v=kPPzp2moQ2",
+      "sizes": "114x114"
+    },
+    {
+      "type": "apple-touch-icon",
+      "url": "https://www.escapefromtarkov.com/apple-touch-icon-120x120.png?v=kPPzp2moQ2",
+      "sizes": "120x120"
+    },
+    {
+      "type": "apple-touch-icon",
+      "url": "https://www.escapefromtarkov.com/apple-touch-icon-144x144.png?v=kPPzp2moQ2",
+      "sizes": "144x144"
+    },
+    {
+      "type": "apple-touch-icon",
+      "url": "https://www.escapefromtarkov.com/apple-touch-icon-152x152.png?v=kPPzp2moQ2",
+      "sizes": "152x152"
+    },
+    {
+      "type": "apple-touch-icon",
+      "url": "https://www.escapefromtarkov.com/apple-touch-icon-180x180.png?v=kPPzp2moQ2",
+      "sizes": "180x180"
+    },
+    {
+      "type": "og:image",
+      "url": "https://www.escapefromtarkov.com/themes/eft-site/images/main_image.jpg",
+      "sizes": null
+    },
+    {
+      "type": "twitter:image",
+      "url": "https://www.escapefromtarkov.com/themes/eft-site/images/main_image.jpg",
+      "sizes": null
+    }
+  ],
+  "colors": {
+    "semantic": {},
+    "palette": [
+      {
+        "color": "rgb(194, 205, 205)",
+        "normalized": "#c2cdcd",
+        "count": 334,
+        "confidence": "high",
+        "sources": [
+          "header",
+          "app-logo",
+          "header-game-selector"
+        ],
+        "lch": "lch(81.59% 3.95 199.11)",
+        "oklch": "oklch(83.99% 0.012 196.93)"
+      },
+      {
+        "color": "rgb(19, 20, 20)",
+        "normalized": "#131414",
+        "count": 36,
+        "confidence": "high",
+        "sources": [],
+        "lch": "lch(6.23% 0.44 199.41)",
+        "oklch": "oklch(19.01% 0.002 197.02)"
+      },
+      {
+        "color": "rgb(238, 251, 255)",
+        "normalized": "#eefbff",
+        "count": 21,
+        "confidence": "high",
+        "sources": [
+          "app-link"
+        ],
+        "lch": "lch(97.79% 4.87 223.94)",
+        "oklch": "oklch(97.96% 0.015 218.05)"
+      },
+      {
+        "color": "rgb(133, 141, 141)",
+        "normalized": "#858d8d",
+        "count": 14,
+        "confidence": "medium",
+        "sources": [
+          "app-link"
+        ],
+        "lch": "lch(58% 3.08 199.11)",
+        "oklch": "oklch(63.68% 0.009 196.92)"
+      },
+      {
+        "color": "rgb(216, 228, 230)",
+        "normalized": "#d8e4e6",
+        "count": 1,
+        "confidence": "medium",
+        "sources": [
+          "hover/focus"
+        ]
+      },
+      {
+        "color": "rgb(189, 214, 192)",
+        "normalized": "#bdd6c0",
+        "count": 1,
+        "confidence": "medium",
+        "sources": [
+          "hover/focus"
+        ]
+      }
+    ],
+    "cssVariables": {},
+    "_raw": [
+      {
+        "color": "rgb(19, 20, 20)",
+        "normalized": "#131414",
+        "count": 36
+      },
+      {
+        "color": "rgb(194, 205, 205)",
+        "normalized": "#c2cdcd",
+        "count": 334
+      },
+      {
+        "color": "rgb(158, 158, 255)",
+        "normalized": "#9e9eff",
+        "count": 248
+      },
+      {
+        "color": "rgb(157, 198, 210)",
+        "normalized": "#9dc6d2",
+        "count": 12
+      },
+      {
+        "color": "rgb(133, 141, 141)",
+        "normalized": "#858d8d",
+        "count": 14
+      },
+      {
+        "color": "rgb(238, 251, 255)",
+        "normalized": "#eefbff",
+        "count": 21
+      }
+    ]
+  },
+  "typography": {
+    "styles": [
+      {
+        "context": "heading-1",
+        "family": "Bender",
+        "fallbacks": null,
+        "size": "46px (2.88rem)",
+        "weight": 400,
+        "lineHeight": "1.17",
+        "spacing": null,
+        "transform": null
+      },
+      {
+        "context": "link",
+        "family": "VinSansPro-Regular",
+        "fallbacks": null,
+        "size": "28px (1.75rem)",
+        "weight": 400,
+        "lineHeight": null,
+        "spacing": null,
+        "transform": null
+      },
+      {
+        "context": "heading-1",
+        "family": "Bender",
+        "fallbacks": null,
+        "size": "28px (1.75rem)",
+        "weight": 400,
+        "lineHeight": "1.36",
+        "spacing": null,
+        "transform": null
+      },
+      {
+        "context": "heading-1",
+        "family": "VinSansPro-Regular",
+        "fallbacks": null,
+        "size": "28px (1.75rem)",
+        "weight": 400,
+        "lineHeight": null,
+        "spacing": null,
+        "transform": null
+      },
+      {
+        "context": "heading-1",
+        "family": "Bender",
+        "fallbacks": null,
+        "size": "24px (1.50rem)",
+        "weight": 400,
+        "lineHeight": "1.33",
+        "spacing": null,
+        "transform": null
+      },
+      {
+        "context": "heading-1",
+        "family": "VinSansPro-Regular",
+        "fallbacks": null,
+        "size": "22px (1.38rem)",
+        "weight": 400,
+        "lineHeight": null,
+        "spacing": null,
+        "transform": null
+      },
+      {
+        "context": "link",
+        "family": "VinSansPro-Regular",
+        "fallbacks": null,
+        "size": "22px (1.38rem)",
+        "weight": 400,
+        "lineHeight": null,
+        "spacing": null,
+        "transform": null
+      },
+      {
+        "context": "link",
+        "family": "Bender-Bold",
+        "fallbacks": null,
+        "size": "18px (1.13rem)",
+        "weight": 400,
+        "lineHeight": "1.11",
+        "spacing": "0.8px",
+        "transform": null
+      },
+      {
+        "context": "heading-1",
+        "family": "Bender-Bold",
+        "fallbacks": null,
+        "size": "18px (1.13rem)",
+        "weight": 400,
+        "lineHeight": "1.11",
+        "spacing": "0.5px",
+        "transform": null
+      },
+      {
+        "context": "heading-1",
+        "family": "VinSansPro-Regular",
+        "fallbacks": null,
+        "size": "18px (1.13rem)",
+        "weight": 400,
+        "lineHeight": "1.11",
+        "spacing": "0.5px",
+        "transform": null
+      },
+      {
+        "context": "heading-1",
+        "family": "Bender-Bold",
+        "fallbacks": null,
+        "size": "18px (1.13rem)",
+        "weight": 400,
+        "lineHeight": "1.11",
+        "spacing": "0.8px",
+        "transform": null
+      },
+      {
+        "context": "heading-1",
+        "family": "VinSansPro-Regular",
+        "fallbacks": null,
+        "size": "18px (1.13rem)",
+        "weight": 400,
+        "lineHeight": "1.00",
+        "spacing": null,
+        "transform": null
+      },
+      {
+        "context": "link",
+        "family": "Bender",
+        "fallbacks": null,
+        "size": "16px (1.00rem)",
+        "weight": 400,
+        "lineHeight": "0.00",
+        "spacing": null,
+        "transform": null
+      },
+      {
+        "context": "link",
+        "family": "VinSansPro-Regular",
+        "fallbacks": null,
+        "size": "14px (0.88rem)",
+        "weight": 400,
+        "lineHeight": null,
+        "spacing": null,
+        "transform": null
+      },
+      {
+        "context": "caption",
+        "family": "VinSansPro-Light",
+        "fallbacks": null,
+        "size": "14px (0.88rem)",
+        "weight": 400,
+        "lineHeight": "1.29",
+        "spacing": null,
+        "transform": null
+      },
+      {
+        "context": "link",
+        "family": "VinSansPro-Light",
+        "fallbacks": null,
+        "size": "14px (0.88rem)",
+        "weight": 400,
+        "lineHeight": "1.29",
+        "spacing": null,
+        "transform": null
+      }
+    ],
+    "sources": {
+      "googleFonts": [],
+      "adobeFonts": false,
+      "variableFonts": false
+    }
+  },
+  "spacing": {
+    "scaleType": "8px",
+    "commonValues": [
+      {
+        "px": "1px",
+        "rem": "0.06rem",
+        "count": 2,
+        "numericValue": 1
+      },
+      {
+        "px": "2px",
+        "rem": "0.13rem",
+        "count": 9,
+        "numericValue": 2
+      },
+      {
+        "px": "3px",
+        "rem": "0.19rem",
+        "count": 20,
+        "numericValue": 3
+      },
+      {
+        "px": "5px",
+        "rem": "0.31rem",
+        "count": 10,
+        "numericValue": 5
+      },
+      {
+        "px": "7px",
+        "rem": "0.44rem",
+        "count": 1,
+        "numericValue": 7
+      },
+      {
+        "px": "8px",
+        "rem": "0.50rem",
+        "count": 1,
+        "numericValue": 8
+      },
+      {
+        "px": "9px",
+        "rem": "0.56rem",
+        "count": 2,
+        "numericValue": 9
+      },
+      {
+        "px": "10px",
+        "rem": "0.63rem",
+        "count": 1,
+        "numericValue": 10
+      },
+      {
+        "px": "11px",
+        "rem": "0.69rem",
+        "count": 3,
+        "numericValue": 11
+      },
+      {
+        "px": "15px",
+        "rem": "0.94rem",
+        "count": 9,
+        "numericValue": 15
+      },
+      {
+        "px": "20px",
+        "rem": "1.25rem",
+        "count": 9,
+        "numericValue": 20
+      },
+      {
+        "px": "21px",
+        "rem": "1.31rem",
+        "count": 1,
+        "numericValue": 21
+      },
+      {
+        "px": "22px",
+        "rem": "1.38rem",
+        "count": 4,
+        "numericValue": 22
+      },
+      {
+        "px": "27px",
+        "rem": "1.69rem",
+        "count": 1,
+        "numericValue": 27
+      },
+      {
+        "px": "30px",
+        "rem": "1.88rem",
+        "count": 18,
+        "numericValue": 30
+      },
+      {
+        "px": "31px",
+        "rem": "1.94rem",
+        "count": 1,
+        "numericValue": 31
+      },
+      {
+        "px": "50px",
+        "rem": "3.13rem",
+        "count": 1,
+        "numericValue": 50
+      },
+      {
+        "px": "100px",
+        "rem": "6.25rem",
+        "count": 1,
+        "numericValue": 100
+      },
+      {
+        "px": "210px",
+        "rem": "13.13rem",
+        "count": 1,
+        "numericValue": 210
+      },
+      {
+        "px": "280px",
+        "rem": "17.50rem",
+        "count": 2,
+        "numericValue": 280
+      }
+    ]
+  },
+  "borderRadius": {
+    "values": [
+      {
+        "value": "1px",
+        "count": 1,
+        "elements": [
+          "div"
+        ],
+        "confidence": "low",
+        "numericValue": 1
+      },
+      {
+        "value": "2px",
+        "count": 7,
+        "elements": [
+          "button"
+        ],
+        "confidence": "medium",
+        "numericValue": 2
+      },
+      {
+        "value": "3px",
+        "count": 2,
+        "elements": [
+          "button"
+        ],
+        "confidence": "low",
+        "numericValue": 3
+      },
+      {
+        "value": "5px",
+        "count": 1,
+        "elements": [
+          "div"
+        ],
+        "confidence": "low",
+        "numericValue": 5
+      }
+    ]
+  },
+  "borders": {
+    "combinations": [
+      {
+        "width": "1px",
+        "style": "solid",
+        "color": "rgb(181, 206, 212)",
+        "count": 5,
+        "elements": [
+          "button"
+        ],
+        "confidence": "medium"
+      },
+      {
+        "width": "1px",
+        "style": "solid",
+        "color": "rgb(28, 32, 35)",
+        "count": 3,
+        "elements": [
+          "div"
+        ],
+        "confidence": "low"
+      },
+      {
+        "width": "0px 0px 1px",
+        "style": "none none solid",
+        "color": "rgb(194, 205, 205)",
+        "count": 1,
+        "elements": [
+          "div"
+        ],
+        "confidence": "low"
+      },
+      {
+        "width": "1px",
+        "style": "solid",
+        "color": "rgba(19, 20, 20, 0.35)",
+        "count": 1,
+        "elements": [
+          "div"
+        ],
+        "confidence": "low"
+      },
+      {
+        "width": "1px",
+        "style": "solid",
+        "color": "rgb(46, 47, 47)",
+        "count": 1,
+        "elements": [
+          "a"
+        ],
+        "confidence": "low"
+      },
+      {
+        "width": "2px",
+        "style": "inset",
+        "color": "rgb(255, 255, 255)",
+        "count": 1,
+        "elements": [
+          "iframe"
+        ],
+        "confidence": "low"
+      }
+    ]
+  },
+  "shadows": [
+    {
+      "shadow": "rgb(0, 0, 0) -1px 1px 4px 0px",
+      "count": 6,
+      "confidence": "high"
+    },
+    {
+      "shadow": "rgb(19, 20, 20) 0px 3px 6px 0px",
+      "count": 1,
+      "confidence": "low"
+    },
+    {
+      "shadow": "rgba(0, 0, 0, 0.8) 0px 0px 2px 0px inset",
+      "count": 1,
+      "confidence": "low"
+    },
+    {
+      "shadow": "rgba(112, 176, 53, 0.55) 0px 0px 10px 3px, rgb(112, 176, 53) 0px 0px 5px 2px inset",
+      "count": 1,
+      "confidence": "low"
+    }
+  ],
+  "components": {
+    "buttons": [
+      {
+        "states": {
+          "default": {
+            "backgroundColor": "rgb(181, 206, 212)",
+            "color": "rgb(19, 20, 20)",
+            "padding": "1px",
+            "borderRadius": "3px",
+            "border": "0px none rgb(19, 20, 20)",
+            "boxShadow": "none",
+            "outline": "rgb(19, 20, 20) none 3px",
+            "transform": "none",
+            "opacity": "1"
+          },
+          "hover": {
+            "opacity": "0.8",
+            "backgroundColor": "rgb(32, 33, 33)",
+            "color": "rgb(194, 205, 205)",
+            "border": "1px solid rgb(64, 68, 68)"
+          },
+          "active": null,
+          "focus": {
+            "boxShadow": "0 0 0 var(--slider-handle-ring-width,3px) var(--slider-handle-ring-color,rgba(16,185,129,.188)),var(--slider-handle-shadow,.5px .5px 2px 1px rgba(0,0,0,.32))",
+            "outline": "none",
+            "opacity": "1"
+          }
+        },
+        "fontWeight": "400",
+        "fontSize": "28px",
+        "classes": "press-button__link",
+        "confidence": "medium"
+      },
+      {
+        "states": {
+          "default": {
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(19, 20, 20)",
+            "padding": "0px 15px",
+            "borderRadius": "3px",
+            "border": "0px none rgb(19, 20, 20)",
+            "boxShadow": "rgb(0, 0, 0) -1px 1px 4px 0px",
+            "outline": "rgb(19, 20, 20) none 3px",
+            "transform": "none",
+            "opacity": "1"
+          },
+          "hover": null,
+          "active": null,
+          "focus": null
+        },
+        "fontWeight": "400",
+        "fontSize": "28px",
+        "classes": "press-button__inner",
+        "confidence": "medium"
+      },
+      {
+        "states": {
+          "default": {
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(19, 20, 20)",
+            "padding": "0px",
+            "borderRadius": "2px",
+            "border": "1px solid rgb(181, 206, 212)",
+            "boxShadow": "rgb(0, 0, 0) -1px 1px 4px 0px",
+            "outline": "rgb(19, 20, 20) none 3px",
+            "transform": "none",
+            "opacity": "1"
+          },
+          "hover": null,
+          "active": null,
+          "focus": null
+        },
+        "fontWeight": "400",
+        "fontSize": "28px",
+        "classes": "press-button__inner",
+        "confidence": "medium"
+      },
+      {
+        "states": {
+          "default": {
+            "backgroundColor": "rgb(194, 205, 205)",
+            "color": "rgb(194, 205, 205)",
+            "padding": "0px",
+            "borderRadius": "2px",
+            "border": "0px none rgb(194, 205, 205)",
+            "boxShadow": "none",
+            "outline": "rgb(194, 205, 205) none 3px",
+            "transform": "none",
+            "opacity": "0"
+          },
+          "hover": {
+            "opacity": "0.1"
+          },
+          "active": null,
+          "focus": null
+        },
+        "fontWeight": "400",
+        "fontSize": "28px",
+        "classes": "border-button__shadow",
+        "confidence": "medium"
+      }
+    ],
+    "inputs": {
+      "text": [],
+      "checkbox": [],
+      "radio": [],
+      "select": []
+    },
+    "links": [
+      {
+        "color": "rgb(158, 158, 255)",
+        "textDecoration": "underline",
+        "fontWeight": "400",
+        "states": {
+          "default": {
+            "color": "rgb(158, 158, 255)",
+            "textDecoration": "underline"
+          },
+          "hover": {
+            "color": "rgb(194, 205, 205)"
+          }
+        }
+      },
+      {
+        "color": "rgb(194, 205, 205)",
+        "textDecoration": "none",
+        "fontWeight": "400",
+        "states": {
+          "default": {
+            "color": "rgb(194, 205, 205)",
+            "textDecoration": "none"
+          },
+          "hover": {
+            "color": "rgb(194, 205, 205)"
+          }
+        }
+      },
+      {
+        "color": "rgb(140, 177, 130)",
+        "textDecoration": "none",
+        "fontWeight": "400",
+        "states": {
+          "default": {
+            "color": "rgb(140, 177, 130)",
+            "textDecoration": "none"
+          },
+          "hover": {
+            "color": "rgb(194, 205, 205)"
+          }
+        }
+      },
+      {
+        "color": "rgb(157, 198, 210)",
+        "textDecoration": "none",
+        "fontWeight": "400",
+        "states": {
+          "default": {
+            "color": "rgb(157, 198, 210)",
+            "textDecoration": "none"
+          },
+          "hover": {
+            "color": "rgb(194, 205, 205)"
+          }
+        }
+      },
+      {
+        "color": "rgb(19, 20, 20)",
+        "textDecoration": "none",
+        "fontWeight": "400",
+        "states": {
+          "default": {
+            "color": "rgb(19, 20, 20)",
+            "textDecoration": "none"
+          },
+          "hover": {
+            "color": "rgb(194, 205, 205)"
+          }
+        }
+      },
+      {
+        "color": "rgb(133, 141, 141)",
+        "textDecoration": "none",
+        "fontWeight": "400",
+        "states": {
+          "default": {
+            "color": "rgb(133, 141, 141)",
+            "textDecoration": "none"
+          },
+          "hover": {
+            "color": "rgb(194, 205, 205)"
+          }
+        }
+      },
+      {
+        "color": "rgb(238, 251, 255)",
+        "textDecoration": "none",
+        "fontWeight": "400",
+        "states": {
+          "default": {
+            "color": "rgb(238, 251, 255)",
+            "textDecoration": "none"
+          },
+          "hover": {
+            "color": "rgb(194, 205, 205)"
+          }
+        }
+      }
+    ],
+    "badges": {
+      "all": [],
+      "byVariant": {
+        "error": [],
+        "warning": [],
+        "success": [],
+        "info": [],
+        "neutral": []
+      }
+    }
+  },
+  "breakpoints": [
+    {
+      "px": "320px"
+    },
+    {
+      "px": "370px"
+    },
+    {
+      "px": "420px"
+    },
+    {
+      "px": "425px"
+    },
+    {
+      "px": "430px"
+    },
+    {
+      "px": "431px"
+    },
+    {
+      "px": "442px"
+    },
+    {
+      "px": "576px"
+    },
+    {
+      "px": "590px"
+    },
+    {
+      "px": "600px"
+    },
+    {
+      "px": "601px"
+    },
+    {
+      "px": "670px"
+    },
+    {
+      "px": "675px"
+    },
+    {
+      "px": "700px"
+    },
+    {
+      "px": "710px"
+    },
+    {
+      "px": "765px"
+    },
+    {
+      "px": "767px"
+    },
+    {
+      "px": "768px"
+    },
+    {
+      "px": "800px"
+    },
+    {
+      "px": "835px"
+    },
+    {
+      "px": "845px"
+    },
+    {
+      "px": "875px"
+    },
+    {
+      "px": "900px"
+    },
+    {
+      "px": "915px"
+    },
+    {
+      "px": "930px"
+    },
+    {
+      "px": "960px"
+    },
+    {
+      "px": "1024px"
+    },
+    {
+      "px": "1050px"
+    },
+    {
+      "px": "1060px"
+    },
+    {
+      "px": "1124px"
+    },
+    {
+      "px": "1145px"
+    },
+    {
+      "px": "1150px"
+    },
+    {
+      "px": "1151px"
+    },
+    {
+      "px": "1200px"
+    },
+    {
+      "px": "1300px"
+    },
+    {
+      "px": "1305px"
+    },
+    {
+      "px": "1350px"
+    },
+    {
+      "px": "1366px"
+    },
+    {
+      "px": "1380px"
+    },
+    {
+      "px": "1400px"
+    },
+    {
+      "px": "1500px"
+    },
+    {
+      "px": "1550px"
+    },
+    {
+      "px": "1555px"
+    },
+    {
+      "px": "1570px"
+    },
+    {
+      "px": "1600px"
+    },
+    {
+      "px": "1650px"
+    },
+    {
+      "px": "1705px"
+    },
+    {
+      "px": "1800px"
+    },
+    {
+      "px": "1805px"
+    },
+    {
+      "px": "1833px"
+    },
+    {
+      "px": "1920px"
+    },
+    {
+      "px": "1921px"
+    },
+    {
+      "px": "2560px"
+    },
+    {
+      "px": "2561px"
+    }
+  ],
+  "iconSystem": [
+    {
+      "name": "SVG Icons",
+      "type": "svg"
+    }
+  ],
+  "frameworks": [
+    {
+      "name": "PrimeReact/Vue/NG",
+      "confidence": "high",
+      "evidence": "14 Prime components"
+    }
+  ]
+}

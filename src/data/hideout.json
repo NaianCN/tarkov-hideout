@@ -1,0 +1,3805 @@
+{
+ "fetchedAt": "2026-12-30",
+ "gameMode": "regular",
+ "stations": [
+  {
+   "id": "5d484fc0654e76006657e0ab",
+   "slug": "stash",
+   "name": "仓库",
+   "levels": [
+    {
+     "level": 1,
+     "constructionTime": 0,
+     "items": [],
+     "requires": {
+      "stations": [],
+      "traders": [],
+      "skills": []
+     }
+    },
+    {
+     "level": 2,
+     "constructionTime": 3600,
+     "items": [
+      {
+       "itemId": "5d1b317c86f7742523398392",
+       "count": 1,
+       "fir": false
+      },
+      {
+       "itemId": "59e35ef086f7741777737012",
+       "count": 10,
+       "fir": false
+      },
+      {
+       "itemId": "590c5bbd86f774785762df04",
+       "count": 4,
+       "fir": false
+      },
+      {
+       "itemId": "5449016a4bdc2d6f028b456f",
+       "count": 2500000,
+       "fir": false
+      },
+      {
+       "itemId": "590c31c586f774245e3141b2",
+       "count": 5,
+       "fir": false
+      }
+     ],
+     "requires": {
+      "stations": [
+       {
+        "stationId": "5d473c1e081959000e530190",
+        "level": 1
+       },
+       {
+        "stationId": "5d484fc0654e76006657e0ab",
+        "level": 1
+       }
+      ],
+      "traders": [],
+      "skills": []
+     }
+    },
+    {
+     "level": 3,
+     "constructionTime": 43200,
+     "items": [
+      {
+       "itemId": "59e35de086f7741778269d84",
+       "count": 2,
+       "fir": false
+      },
+      {
+       "itemId": "59e35ef086f7741777737012",
+       "count": 15,
+       "fir": false
+      },
+      {
+       "itemId": "5449016a4bdc2d6f028b456f",
+       "count": 8500000,
+       "fir": false
+      },
+      {
+       "itemId": "590c31c586f774245e3141b2",
+       "count": 7,
+       "fir": false
+      }
+     ],
+     "requires": {
+      "stations": [
+       {
+        "stationId": "5d473c1e081959000e530190",
+        "level": 2
+       },
+       {
+        "stationId": "5d388e97081959000a123acf",
+        "level": 2
+       },
+       {
+        "stationId": "5d484fc0654e76006657e0ab",
+        "level": 2
+       }
+      ],
+      "traders": [],
+      "skills": []
+     }
+    },
+    {
+     "level": 4,
+     "constructionTime": 345600,
+     "items": [
+      {
+       "itemId": "569668774bdc2da2298b4568",
+       "count": 200000,
+       "fir": false
+      },
+      {
+       "itemId": "57347c5b245977448d35f6e1",
+       "count": 10,
+       "fir": false
+      },
+      {
+       "itemId": "57347c77245977448d35f6e2",
+       "count": 10,
+       "fir": false
+      },
+      {
+       "itemId": "590c35a486f774273531c822",
+       "count": 8,
+       "fir": false
+      },
+      {
+       "itemId": "60391afc25aff57af81f7085",
+       "count": 2,
+       "fir": true
+      }
+     ],
+     "requires": {
+      "stations": [
+       {
+        "stationId": "5d3b396e33c48f02b81cd9f3",
+        "level": 3
+       },
+       {
+        "stationId": "5d484fda654e7600681d9315",
+        "level": 3
+       },
+       {
+        "stationId": "5d388e97081959000a123acf",
+        "level": 3
+       },
+       {
+        "stationId": "5d484fc0654e76006657e0ab",
+        "level": 3
+       },
+       {
+        "stationId": "5d484fdf654e7600691aadf8",
+        "level": 2
+       }
+      ],
+      "traders": [],
+      "skills": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "5d388e97081959000a123acf",
+   "slug": "heating",
+   "name": "供暖",
+   "levels": [
+    {
+     "level": 1,
+     "constructionTime": 0,
+     "items": [
+      {
+       "itemId": "5449016a4bdc2d6f028b456f",
+       "count": 25000,
+       "fir": false
+      },
+      {
+       "itemId": "57347b8b24597737dd42e192",
+       "count": 2,
+       "fir": false
+      }
+     ],
+     "requires": {
+      "stations": [],
+      "traders": [],
+      "skills": []
+     }
+    },
+    {
+     "level": 2,
+     "constructionTime": 3600,
+     "items": [
+      {
+       "itemId": "5449016a4bdc2d6f028b456f",
+       "count": 50000,
+       "fir": false
+      },
+      {
+       "itemId": "5e2af2bc86f7746d3f3c33fc",
+       "count": 2,
+       "fir": false
+      },
+      {
+       "itemId": "590a373286f774287540368b",
+       "count": 5,
+       "fir": false
+      },
+      {
+       "itemId": "56742c284bdc2d98058b456d",
+       "count": 5,
+       "fir": false
+      }
+     ],
+     "requires": {
+      "stations": [
+       {
+        "stationId": "5d473c1e081959000e530190",
+        "level": 1
+       },
+       {
+        "stationId": "5d388e97081959000a123acf",
+        "level": 1
+       }
+      ],
+      "traders": [],
+      "skills": [
+       {
+        "name": "耐力",
+        "level": 1
+       }
+      ]
+     }
+    },
+    {
+     "level": 3,
+     "constructionTime": 28800,
+     "items": [
+      {
+       "itemId": "5d1c774f86f7746d6620f8db",
+       "count": 10,
+       "fir": false
+      },
+      {
+       "itemId": "5c06779c86f77426e00dd782",
+       "count": 10,
+       "fir": false
+      },
+      {
+       "itemId": "5d1b313086f77425227d1678",
+       "count": 4,
+       "fir": true
+      },
+      {
+       "itemId": "619cbf476b8a1b37a54eebf8",
+       "count": 2,
+       "fir": true
+      }
+     ],
+     "requires": {
+      "stations": [
+       {
+        "stationId": "5d3b396e33c48f02b81cd9f3",
+        "level": 2
+       },
+       {
+        "stationId": "5d484fda654e7600681d9315",
+        "level": 2
+       },
+       {
+        "stationId": "5d388e97081959000a123acf",
+        "level": 2
+       }
+      ],
+      "traders": [
+       {
+        "name": "Ragman",
+        "value": 2,
+        "type": "level"
+       }
+      ],
+      "skills": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "5d3b396e33c48f02b81cd9f3",
+   "slug": "generator",
+   "name": "发电机",
+   "levels": [
+    {
+     "level": 1,
+     "constructionTime": 0,
+     "items": [
+      {
+       "itemId": "5449016a4bdc2d6f028b456f",
+       "count": 100000,
+       "fir": false
+      },
+      {
+       "itemId": "590a3c0a86f774385a33c450",
+       "count": 1,
+       "fir": false
+      }
+     ],
+     "requires": {
+      "stations": [
+       {
+        "stationId": "5d484fb3654e7600681d9314",
+        "level": 1
+       }
+      ],
+      "traders": [],
+      "skills": []
+     }
+    },
+    {
+     "level": 2,
+     "constructionTime": 3600,
+     "items": [
+      {
+       "itemId": "5d1b313086f77425227d1678",
+       "count": 10,
+       "fir": false
+      },
+      {
+       "itemId": "5d1b2fa286f77425227d1674",
+       "count": 1,
+       "fir": false
+      },
+      {
+       "itemId": "5c06779c86f77426e00dd782",
+       "count": 15,
+       "fir": false
+      },
+      {
+       "itemId": "619cbfeb6b8a1b37a54eebfa",
+       "count": 1,
+       "fir": false
+      }
+     ],
+     "requires": {
+      "stations": [
+       {
+        "stationId": "5d484fb3654e7600681d9314",
+        "level": 1
+       },
+       {
+        "stationId": "5d473c1e081959000e530190",
+        "level": 1
+       },
+       {
+        "stationId": "5d3b396e33c48f02b81cd9f3",
+        "level": 1
+       }
+      ],
+      "traders": [],
+      "skills": []
+     }
+    },
+    {
+     "level": 3,
+     "constructionTime": 57600,
+     "items": [
+      {
+       "itemId": "5d1b313086f77425227d1678",
+       "count": 12,
+       "fir": false
+      },
+      {
+       "itemId": "5d1b2fa286f77425227d1674",
+       "count": 3,
+       "fir": true
+      },
+      {
+       "itemId": "590a3c0a86f774385a33c450",
+       "count": 16,
+       "fir": false
+      },
+      {
+       "itemId": "57347c2e24597744902c94a1",
+       "count": 5,
+       "fir": true
+      },
+      {
+       "itemId": "61bf7b6302b3924be92fa8c3",
+       "count": 10,
+       "fir": false
+      }
+     ],
+     "requires": {
+      "stations": [
+       {
+        "stationId": "5d484fb3654e7600681d9314",
+        "level": 3
+       },
+       {
+        "stationId": "5d473c1e081959000e530190",
+        "level": 3
+       },
+       {
+        "stationId": "5d3b396e33c48f02b81cd9f3",
+        "level": 2
+       }
+      ],
+      "traders": [],
+      "skills": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "5d473c1e081959000e530190",
+   "slug": "vents",
+   "name": "通风",
+   "levels": [
+    {
+     "level": 1,
+     "constructionTime": 0,
+     "items": [
+      {
+       "itemId": "5449016a4bdc2d6f028b456f",
+       "count": 25000,
+       "fir": false
+      }
+     ],
+     "requires": {
+      "stations": [],
+      "traders": [],
+      "skills": []
+     }
+    },
+    {
+     "level": 2,
+     "constructionTime": 3600,
+     "items": [
+      {
+       "itemId": "5d1b2fa286f77425227d1674",
+       "count": 1,
+       "fir": false
+      },
+      {
+       "itemId": "5733279d245977289b77ec24",
+       "count": 1,
+       "fir": false
+      },
+      {
+       "itemId": "5734779624597737e04bf329",
+       "count": 5,
+       "fir": false
+      },
+      {
+       "itemId": "61bf7b6302b3924be92fa8c3",
+       "count": 5,
+       "fir": false
+      }
+     ],
+     "requires": {
+      "stations": [
+       {
+        "stationId": "5d473c1e081959000e530190",
+        "level": 1
+       }
+      ],
+      "traders": [],
+      "skills": []
+     }
+    },
+    {
+     "level": 3,
+     "constructionTime": 36000,
+     "items": [
+      {
+       "itemId": "5d1b2fa286f77425227d1674",
+       "count": 4,
+       "fir": true
+      },
+      {
+       "itemId": "5c06779c86f77426e00dd782",
+       "count": 14,
+       "fir": false
+      },
+      {
+       "itemId": "590a3b0486f7743954552bdb",
+       "count": 5,
+       "fir": false
+      },
+      {
+       "itemId": "5733279d245977289b77ec24",
+       "count": 4,
+       "fir": true
+      },
+      {
+       "itemId": "61bf7b6302b3924be92fa8c3",
+       "count": 10,
+       "fir": false
+      }
+     ],
+     "requires": {
+      "stations": [
+       {
+        "stationId": "5d3b396e33c48f02b81cd9f3",
+        "level": 1
+       },
+       {
+        "stationId": "5d473c1e081959000e530190",
+        "level": 2
+       }
+      ],
+      "traders": [],
+      "skills": [
+       {
+        "name": "力量",
+        "level": 2
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "5d484fb3654e7600681d9314",
+   "slug": "security",
+   "name": "安保",
+   "levels": [
+    {
+     "level": 1,
+     "constructionTime": 0,
+     "items": [
+      {
+       "itemId": "5449016a4bdc2d6f028b456f",
+       "count": 20000,
+       "fir": false
+      },
+      {
+       "itemId": "590c2c9c86f774245b1f03f2",
+       "count": 1,
+       "fir": false
+      }
+     ],
+     "requires": {
+      "stations": [],
+      "traders": [],
+      "skills": []
+     }
+    },
+    {
+     "level": 2,
+     "constructionTime": 3600,
+     "items": [
+      {
+       "itemId": "5449016a4bdc2d6f028b456f",
+       "count": 45000,
+       "fir": false
+      },
+      {
+       "itemId": "5af04b6486f774195a3ebb49",
+       "count": 1,
+       "fir": false
+      },
+      {
+       "itemId": "590c5bbd86f774785762df04",
+       "count": 2,
+       "fir": false
+      },
+      {
+       "itemId": "60391b0fb847c71012789415",
+       "count": 2,
+       "fir": false
+      }
+     ],
+     "requires": {
+      "stations": [
+       {
+        "stationId": "5d494a205b56502f18c98a06",
+        "level": 1
+       },
+       {
+        "stationId": "5d484fb3654e7600681d9314",
+        "level": 1
+       }
+      ],
+      "traders": [],
+      "skills": [
+       {
+        "name": "耐力",
+        "level": 2
+       }
+      ]
+     }
+    },
+    {
+     "level": 3,
+     "constructionTime": 61200,
+     "items": [
+      {
+       "itemId": "5d1b304286f774253763a528",
+       "count": 2,
+       "fir": true
+      },
+      {
+       "itemId": "5c06779c86f77426e00dd782",
+       "count": 10,
+       "fir": false
+      },
+      {
+       "itemId": "5d1b2ffd86f77425243e8d17",
+       "count": 8,
+       "fir": false
+      },
+      {
+       "itemId": "590c392f86f77444754deb29",
+       "count": 1,
+       "fir": true
+      }
+     ],
+     "requires": {
+      "stations": [
+       {
+        "stationId": "5d494a205b56502f18c98a06",
+        "level": 3
+       },
+       {
+        "stationId": "5d484fb3654e7600681d9314",
+        "level": 2
+       }
+      ],
+      "traders": [],
+      "skills": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "5d484fba654e7600691aadf7",
+   "slug": "lavatory",
+   "name": "卫生间",
+   "levels": [
+    {
+     "level": 1,
+     "constructionTime": 0,
+     "items": [
+      {
+       "itemId": "5449016a4bdc2d6f028b456f",
+       "count": 2000,
+       "fir": false
+      },
+      {
+       "itemId": "5c13cef886f774072e618e82",
+       "count": 1,
+       "fir": false
+      },
+      {
+       "itemId": "57347c93245977448d35f6e3",
+       "count": 1,
+       "fir": false
+      },
+      {
+       "itemId": "5c13cd2486f774072c757944",
+       "count": 1,
+       "fir": false
+      },
+      {
+       "itemId": "62a0a098de7ac8199358053b",
+       "count": 1,
+       "fir": false
+      }
+     ],
+     "requires": {
+      "stations": [],
+      "traders": [],
+      "skills": []
+     }
+    },
+    {
+     "level": 2,
+     "constructionTime": 3600,
+     "items": [
+      {
+       "itemId": "59e35cbb86f7741778269d83",
+       "count": 6,
+       "fir": false
+      },
+      {
+       "itemId": "59e35ef086f7741777737012",
+       "count": 6,
+       "fir": false
+      },
+      {
+       "itemId": "59e35de086f7741778269d84",
+       "count": 1,
+       "fir": false
+      },
+      {
+       "itemId": "5e2af29386f7746d4159f077",
+       "count": 3,
+       "fir": false
+      },
+      {
+       "itemId": "61bf83814088ec1a363d7097",
+       "count": 2,
+       "fir": false
+      }
+     ],
+     "requires": {
+      "stations": [
+       {
+        "stationId": "5d484fc8654e760065037abf",
+        "level": 1
+       },
+       {
+        "stationId": "5d473c1e081959000e530190",
+        "level": 1
+       },
+       {
+        "stationId": "5d484fba654e7600691aadf7",
+        "level": 1
+       }
+      ],
+      "traders": [],
+      "skills": []
+     }
+    },
+    {
+     "level": 3,
+     "constructionTime": 25200,
+     "items": [
+      {
+       "itemId": "59e35cbb86f7741778269d83",
+       "count": 10,
+       "fir": false
+      },
+      {
+       "itemId": "5d1b327086f7742525194449",
+       "count": 2,
+       "fir": true
+      },
+      {
+       "itemId": "590c2e1186f77425357b6124",
+       "count": 1,
+       "fir": true
+      },
+      {
+       "itemId": "590c346786f77423e50ed342",
+       "count": 6,
+       "fir": false
+      }
+     ],
+     "requires": {
+      "stations": [
+       {
+        "stationId": "5d473c1e081959000e530190",
+        "level": 2
+       },
+       {
+        "stationId": "5d484fc8654e760065037abf",
+        "level": 2
+       },
+       {
+        "stationId": "5d484fba654e7600691aadf7",
+        "level": 2
+       }
+      ],
+      "traders": [],
+      "skills": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "5d484fc8654e760065037abf",
+   "slug": "water-collector",
+   "name": "集水器",
+   "levels": [
+    {
+     "level": 1,
+     "constructionTime": 0,
+     "items": [
+      {
+       "itemId": "59e35cbb86f7741778269d83",
+       "count": 4,
+       "fir": false
+      },
+      {
+       "itemId": "57347c5b245977448d35f6e1",
+       "count": 5,
+       "fir": false
+      },
+      {
+       "itemId": "57347c77245977448d35f6e2",
+       "count": 5,
+       "fir": false
+      },
+      {
+       "itemId": "57347c1124597737fb1379e3",
+       "count": 3,
+       "fir": false
+      }
+     ],
+     "requires": {
+      "stations": [],
+      "traders": [],
+      "skills": []
+     }
+    },
+    {
+     "level": 2,
+     "constructionTime": 7200,
+     "items": [
+      {
+       "itemId": "59e35cbb86f7741778269d83",
+       "count": 6,
+       "fir": false
+      },
+      {
+       "itemId": "5d1b2fa286f77425227d1674",
+       "count": 2,
+       "fir": false
+      },
+      {
+       "itemId": "590c2e1186f77425357b6124",
+       "count": 2,
+       "fir": false
+      },
+      {
+       "itemId": "5e2af29386f7746d4159f077",
+       "count": 5,
+       "fir": false
+      }
+     ],
+     "requires": {
+      "stations": [
+       {
+        "stationId": "5d484fda654e7600681d9315",
+        "level": 1
+       },
+       {
+        "stationId": "5d484fc8654e760065037abf",
+        "level": 1
+       }
+      ],
+      "traders": [],
+      "skills": [
+       {
+        "name": "专注",
+        "level": 3
+       }
+      ]
+     }
+    },
+    {
+     "level": 3,
+     "constructionTime": 57600,
+     "items": [
+      {
+       "itemId": "5449016a4bdc2d6f028b456f",
+       "count": 20000,
+       "fir": false
+      },
+      {
+       "itemId": "5af04b6486f774195a3ebb49",
+       "count": 2,
+       "fir": true
+      },
+      {
+       "itemId": "590c35a486f774273531c822",
+       "count": 10,
+       "fir": false
+      },
+      {
+       "itemId": "60391afc25aff57af81f7085",
+       "count": 1,
+       "fir": true
+      }
+     ],
+     "requires": {
+      "stations": [
+       {
+        "stationId": "5d3b396e33c48f02b81cd9f3",
+        "level": 3
+       },
+       {
+        "stationId": "5d484fc8654e760065037abf",
+        "level": 2
+       },
+       {
+        "stationId": "5d388e97081959000a123acf",
+        "level": 2
+       }
+      ],
+      "traders": [],
+      "skills": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "5d484fcd654e7668ec2ec322",
+   "slug": "medstation",
+   "name": "医疗站",
+   "levels": [
+    {
+     "level": 1,
+     "constructionTime": 0,
+     "items": [
+      {
+       "itemId": "5449016a4bdc2d6f028b456f",
+       "count": 50000,
+       "fir": false
+      },
+      {
+       "itemId": "5d1b3f2d86f774253763b735",
+       "count": 1,
+       "fir": false
+      },
+      {
+       "itemId": "5d1b3a5d86f774252167ba22",
+       "count": 1,
+       "fir": false
+      },
+      {
+       "itemId": "544fb25a4bdc2dfb738b4567",
+       "count": 2,
+       "fir": false
+      },
+      {
+       "itemId": "62a0a043cf4a99369e2624a5",
+       "count": 1,
+       "fir": false
+      }
+     ],
+     "requires": {
+      "stations": [],
+      "traders": [],
+      "skills": []
+     }
+    },
+    {
+     "level": 2,
+     "constructionTime": 3600,
+     "items": [
+      {
+       "itemId": "5449016a4bdc2d6f028b456f",
+       "count": 150000,
+       "fir": false
+      },
+      {
+       "itemId": "5b4335ba86f7744d2837a264",
+       "count": 2,
+       "fir": false
+      },
+      {
+       "itemId": "59e3606886f77417674759a5",
+       "count": 6,
+       "fir": false
+      },
+      {
+       "itemId": "5e831507ea0a7c419c2f9bd9",
+       "count": 10,
+       "fir": false
+      },
+      {
+       "itemId": "619cc01e0a7c3a1a2731940c",
+       "count": 3,
+       "fir": false
+      }
+     ],
+     "requires": {
+      "stations": [
+       {
+        "stationId": "5d3b396e33c48f02b81cd9f3",
+        "level": 1
+       },
+       {
+        "stationId": "5d484fcd654e7668ec2ec322",
+        "level": 1
+       }
+      ],
+      "traders": [],
+      "skills": [
+       {
+        "name": "健康",
+        "level": 2
+       }
+      ]
+     }
+    },
+    {
+     "level": 3,
+     "constructionTime": 43200,
+     "items": [
+      {
+       "itemId": "5449016a4bdc2d6f028b456f",
+       "count": 500000,
+       "fir": false
+      },
+      {
+       "itemId": "59e3606886f77417674759a5",
+       "count": 10,
+       "fir": false
+      },
+      {
+       "itemId": "5c0530ee86f774697952d952",
+       "count": 1,
+       "fir": false
+      },
+      {
+       "itemId": "5af0534a86f7743b6f354284",
+       "count": 1,
+       "fir": true
+      }
+     ],
+     "requires": {
+      "stations": [
+       {
+        "stationId": "5d3b396e33c48f02b81cd9f3",
+        "level": 2
+       },
+       {
+        "stationId": "5d484fba654e7600691aadf7",
+        "level": 2
+       },
+       {
+        "stationId": "5d484fcd654e7668ec2ec322",
+        "level": 2
+       }
+      ],
+      "traders": [],
+      "skills": [
+       {
+        "name": "活力",
+        "level": 3
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "5d484fd1654e76006732bf2e",
+   "slug": "nutrition-unit",
+   "name": "营养部",
+   "levels": [
+    {
+     "level": 1,
+     "constructionTime": 0,
+     "items": [
+      {
+       "itemId": "5449016a4bdc2d6f028b456f",
+       "count": 25000,
+       "fir": false
+      },
+      {
+       "itemId": "5d1b313086f77425227d1678",
+       "count": 2,
+       "fir": false
+      },
+      {
+       "itemId": "59e36c6f86f774176c10a2a7",
+       "count": 1,
+       "fir": false
+      },
+      {
+       "itemId": "62a09ee4cf4a99369e262453",
+       "count": 1,
+       "fir": false
+      }
+     ],
+     "requires": {
+      "stations": [
+       {
+        "stationId": "5d3b396e33c48f02b81cd9f3",
+        "level": 1
+       }
+      ],
+      "traders": [],
+      "skills": []
+     }
+    },
+    {
+     "level": 2,
+     "constructionTime": 0,
+     "items": [
+      {
+       "itemId": "590c311186f77424d1667482",
+       "count": 4,
+       "fir": false
+      },
+      {
+       "itemId": "59e35cbb86f7741778269d83",
+       "count": 4,
+       "fir": false
+      },
+      {
+       "itemId": "59faf98186f774067b6be103",
+       "count": 2,
+       "fir": false
+      },
+      {
+       "itemId": "5d1b313086f77425227d1678",
+       "count": 3,
+       "fir": false
+      }
+     ],
+     "requires": {
+      "stations": [
+       {
+        "stationId": "5d484fba654e7600691aadf7",
+        "level": 2
+       },
+       {
+        "stationId": "5d484fd1654e76006732bf2e",
+        "level": 1
+       }
+      ],
+      "traders": [],
+      "skills": []
+     }
+    },
+    {
+     "level": 3,
+     "constructionTime": 50400,
+     "items": [
+      {
+       "itemId": "5449016a4bdc2d6f028b456f",
+       "count": 125000,
+       "fir": false
+      },
+      {
+       "itemId": "5af0484c86f7740f02001f7f",
+       "count": 5,
+       "fir": false
+      },
+      {
+       "itemId": "59e35abd86f7741778269d82",
+       "count": 5,
+       "fir": false
+      },
+      {
+       "itemId": "5e2af00086f7746d3f3c33f7",
+       "count": 2,
+       "fir": true
+      }
+     ],
+     "requires": {
+      "stations": [
+       {
+        "stationId": "5d3b396e33c48f02b81cd9f3",
+        "level": 2
+       },
+       {
+        "stationId": "5d484fba654e7600691aadf7",
+        "level": 2
+       },
+       {
+        "stationId": "5d484fc0654e76006657e0ab",
+        "level": 2
+       },
+       {
+        "stationId": "5d484fd1654e76006732bf2e",
+        "level": 2
+       }
+      ],
+      "traders": [],
+      "skills": [
+       {
+        "name": "代谢",
+        "level": 3
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "5d484fd6654e76051d3cc791",
+   "slug": "rest-space",
+   "name": "休息区",
+   "levels": [
+    {
+     "level": 1,
+     "constructionTime": 0,
+     "items": [
+      {
+       "itemId": "5449016a4bdc2d6f028b456f",
+       "count": 10000,
+       "fir": false
+      },
+      {
+       "itemId": "57347c1124597737fb1379e3",
+       "count": 1,
+       "fir": false
+      },
+      {
+       "itemId": "57347b8b24597737dd42e192",
+       "count": 1,
+       "fir": false
+      }
+     ],
+     "requires": {
+      "stations": [
+       {
+        "stationId": "5d473c1e081959000e530190",
+        "level": 1
+       }
+      ],
+      "traders": [],
+      "skills": []
+     }
+    },
+    {
+     "level": 2,
+     "constructionTime": 3600,
+     "items": [
+      {
+       "itemId": "5449016a4bdc2d6f028b456f",
+       "count": 75000,
+       "fir": false
+      },
+      {
+       "itemId": "5734781f24597737e04bf32a",
+       "count": 1,
+       "fir": false
+      },
+      {
+       "itemId": "590a391c86f774385a33c404",
+       "count": 1,
+       "fir": false
+      },
+      {
+       "itemId": "590a3cd386f77436f20848cb",
+       "count": 5,
+       "fir": false
+      }
+     ],
+     "requires": {
+      "stations": [
+       {
+        "stationId": "5d3b396e33c48f02b81cd9f3",
+        "level": 1
+       },
+       {
+        "stationId": "5d484fd6654e76051d3cc791",
+        "level": 1
+       }
+      ],
+      "traders": [],
+      "skills": []
+     }
+    },
+    {
+     "level": 3,
+     "constructionTime": 7200,
+     "items": [
+      {
+       "itemId": "59e36c6f86f774176c10a2a7",
+       "count": 5,
+       "fir": false
+      },
+      {
+       "itemId": "5c06782b86f77426df5407d2",
+       "count": 5,
+       "fir": false
+      },
+      {
+       "itemId": "5c06779c86f77426e00dd782",
+       "count": 10,
+       "fir": false
+      },
+      {
+       "itemId": "5e2aedd986f7746d404f3aa4",
+       "count": 4,
+       "fir": false
+      }
+     ],
+     "requires": {
+      "stations": [
+       {
+        "stationId": "5d484fd6654e76051d3cc791",
+        "level": 2
+       }
+      ],
+      "traders": [],
+      "skills": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "5d484fda654e7600681d9315",
+   "slug": "workbench",
+   "name": "工作台",
+   "levels": [
+    {
+     "level": 1,
+     "constructionTime": 0,
+     "items": [
+      {
+       "itemId": "57347c77245977448d35f6e2",
+       "count": 2,
+       "fir": false
+      },
+      {
+       "itemId": "57347c5b245977448d35f6e1",
+       "count": 2,
+       "fir": false
+      },
+      {
+       "itemId": "544fb5454bdc2df8738b456a",
+       "count": 1,
+       "fir": false
+      }
+     ],
+     "requires": {
+      "stations": [],
+      "traders": [],
+      "skills": []
+     }
+    },
+    {
+     "level": 2,
+     "constructionTime": 3600,
+     "items": [
+      {
+       "itemId": "590c2e1186f77425357b6124",
+       "count": 3,
+       "fir": false
+      },
+      {
+       "itemId": "59e35de086f7741778269d84",
+       "count": 2,
+       "fir": false
+      },
+      {
+       "itemId": "57347c5b245977448d35f6e1",
+       "count": 10,
+       "fir": false
+      },
+      {
+       "itemId": "5d1c819a86f774771b0acd6c",
+       "count": 3,
+       "fir": false
+      },
+      {
+       "itemId": "62a0a0bb621468534a797ad5",
+       "count": 1,
+       "fir": false
+      }
+     ],
+     "requires": {
+      "stations": [
+       {
+        "stationId": "5d494a205b56502f18c98a06",
+        "level": 1
+       },
+       {
+        "stationId": "5d484fda654e7600681d9315",
+        "level": 1
+       }
+      ],
+      "traders": [],
+      "skills": []
+     }
+    },
+    {
+     "level": 3,
+     "constructionTime": 39604,
+     "items": [
+      {
+       "itemId": "5449016a4bdc2d6f028b456f",
+       "count": 395000,
+       "fir": false
+      },
+      {
+       "itemId": "5af04b6486f774195a3ebb49",
+       "count": 2,
+       "fir": true
+      },
+      {
+       "itemId": "5bc9b355d4351e6d1509862a",
+       "count": 1,
+       "fir": true
+      },
+      {
+       "itemId": "60391a8b3364dc22b04d0ce5",
+       "count": 5,
+       "fir": false
+      }
+     ],
+     "requires": {
+      "stations": [
+       {
+        "stationId": "5d3b396e33c48f02b81cd9f3",
+        "level": 2
+       },
+       {
+        "stationId": "5d484fc0654e76006657e0ab",
+        "level": 2
+       },
+       {
+        "stationId": "5d484fda654e7600681d9315",
+        "level": 2
+       }
+      ],
+      "traders": [],
+      "skills": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "5d484fdf654e7600691aadf8",
+   "slug": "intelligence-center",
+   "name": "情报中心",
+   "levels": [
+    {
+     "level": 1,
+     "constructionTime": 0,
+     "items": [
+      {
+       "itemId": "5c12613b86f7743bbe2c3f76",
+       "count": 1,
+       "fir": false
+      },
+      {
+       "itemId": "62a0a124de7ac81993580542",
+       "count": 1,
+       "fir": false
+      },
+      {
+       "itemId": "574eb85c245977648157eec3",
+       "count": 1,
+       "fir": false
+      },
+      {
+       "itemId": "5d1b304286f774253763a528",
+       "count": 1,
+       "fir": false
+      },
+      {
+       "itemId": "59e36c6f86f774176c10a2a7",
+       "count": 1,
+       "fir": false
+      }
+     ],
+     "requires": {
+      "stations": [
+       {
+        "stationId": "5d484fb3654e7600681d9314",
+        "level": 1
+       },
+       {
+        "stationId": "5d473c1e081959000e530190",
+        "level": 1
+       },
+       {
+        "stationId": "5d3b396e33c48f02b81cd9f3",
+        "level": 1
+       },
+       {
+        "stationId": "5d484fda654e7600681d9315",
+        "level": 1
+       }
+      ],
+      "traders": [],
+      "skills": []
+     }
+    },
+    {
+     "level": 2,
+     "constructionTime": 3600,
+     "items": [
+      {
+       "itemId": "5c12613b86f7743bbe2c3f76",
+       "count": 3,
+       "fir": false
+      },
+      {
+       "itemId": "590c621186f774138d11ea29",
+       "count": 3,
+       "fir": false
+      },
+      {
+       "itemId": "59e36c6f86f774176c10a2a7",
+       "count": 7,
+       "fir": false
+      },
+      {
+       "itemId": "590a386e86f77429692b27ab",
+       "count": 8,
+       "fir": false
+      }
+     ],
+     "requires": {
+      "stations": [
+       {
+        "stationId": "5d484fb3654e7600681d9314",
+        "level": 2
+       },
+       {
+        "stationId": "5d484fcd654e7668ec2ec322",
+        "level": 2
+       },
+       {
+        "stationId": "5d484fd1654e76006732bf2e",
+        "level": 2
+       },
+       {
+        "stationId": "5d484fdf654e7600691aadf8",
+        "level": 1
+       }
+      ],
+      "traders": [],
+      "skills": [
+       {
+        "name": "专注",
+        "level": 3
+       }
+      ]
+     }
+    },
+    {
+     "level": 3,
+     "constructionTime": 86400,
+     "items": [
+      {
+       "itemId": "5c052f6886f7746b1e3db148",
+       "count": 2,
+       "fir": true
+      },
+      {
+       "itemId": "5c05300686f7746dce784e5d",
+       "count": 2,
+       "fir": false
+      },
+      {
+       "itemId": "62a0a16d0b9d3c46de5b6e97",
+       "count": 8,
+       "fir": false
+      },
+      {
+       "itemId": "5d0375ff86f774186372f685",
+       "count": 8,
+       "fir": false
+      },
+      {
+       "itemId": "61bf7c024770ee6f9c6b8b53",
+       "count": 2,
+       "fir": false
+      },
+      {
+       "itemId": "6389c7f115805221fb410466",
+       "count": 1,
+       "fir": false
+      }
+     ],
+     "requires": {
+      "stations": [
+       {
+        "stationId": "5d484fda654e7600681d9315",
+        "level": 3
+       },
+       {
+        "stationId": "5d3b396e33c48f02b81cd9f3",
+        "level": 3
+       },
+       {
+        "stationId": "5d484fdf654e7600691aadf8",
+        "level": 2
+       }
+      ],
+      "traders": [],
+      "skills": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "5d484fe3654e76006657e0ac",
+   "slug": "shooting-range",
+   "name": "靶场",
+   "levels": [
+    {
+     "level": 1,
+     "constructionTime": 3600,
+     "items": [
+      {
+       "itemId": "57347c77245977448d35f6e2",
+       "count": 1,
+       "fir": false
+      },
+      {
+       "itemId": "57347c5b245977448d35f6e1",
+       "count": 1,
+       "fir": false
+      },
+      {
+       "itemId": "61bf7b6302b3924be92fa8c3",
+       "count": 1,
+       "fir": false
+      },
+      {
+       "itemId": "5449016a4bdc2d6f028b456f",
+       "count": 20000,
+       "fir": false
+      }
+     ],
+     "requires": {
+      "stations": [
+       {
+        "stationId": "5d494a205b56502f18c98a06",
+        "level": 1
+       }
+      ],
+      "traders": [],
+      "skills": []
+     }
+    },
+    {
+     "level": 2,
+     "constructionTime": 86400,
+     "items": [
+      {
+       "itemId": "590c2e1186f77425357b6124",
+       "count": 1,
+       "fir": true
+      },
+      {
+       "itemId": "61bf7b6302b3924be92fa8c3",
+       "count": 8,
+       "fir": false
+      },
+      {
+       "itemId": "590c2c9c86f774245b1f03f2",
+       "count": 1,
+       "fir": true
+      },
+      {
+       "itemId": "5c06779c86f77426e00dd782",
+       "count": 6,
+       "fir": false
+      },
+      {
+       "itemId": "59e35ef086f7741777737012",
+       "count": 3,
+       "fir": false
+      },
+      {
+       "itemId": "5e2af22086f7746d3f3c33fa",
+       "count": 3,
+       "fir": false
+      },
+      {
+       "itemId": "5d1b2fa286f77425227d1674",
+       "count": 3,
+       "fir": true
+      },
+      {
+       "itemId": "590a3cd386f77436f20848cb",
+       "count": 6,
+       "fir": false
+      },
+      {
+       "itemId": "5b4391a586f7745321235ab2",
+       "count": 3,
+       "fir": false
+      },
+      {
+       "itemId": "59e35de086f7741778269d84",
+       "count": 1,
+       "fir": true
+      }
+     ],
+     "requires": {
+      "stations": [
+       {
+        "stationId": "5d494a205b56502f18c98a06",
+        "level": 3
+       },
+       {
+        "stationId": "5d484fda654e7600681d9315",
+        "level": 2
+       },
+       {
+        "stationId": "5d484fe3654e76006657e0ac",
+        "level": 1
+       }
+      ],
+      "traders": [],
+      "skills": []
+     }
+    },
+    {
+     "level": 3,
+     "constructionTime": 86400,
+     "items": [
+      {
+       "itemId": "62a0a0bb621468534a797ad5",
+       "count": 1,
+       "fir": true
+      },
+      {
+       "itemId": "5c06779c86f77426e00dd782",
+       "count": 10,
+       "fir": false
+      },
+      {
+       "itemId": "590a3b0486f7743954552bdb",
+       "count": 5,
+       "fir": false
+      },
+      {
+       "itemId": "61bf7b6302b3924be92fa8c3",
+       "count": 5,
+       "fir": false
+      },
+      {
+       "itemId": "5c06782b86f77426df5407d2",
+       "count": 5,
+       "fir": false
+      },
+      {
+       "itemId": "5d1b313086f77425227d1678",
+       "count": 5,
+       "fir": false
+      },
+      {
+       "itemId": "59e36c6f86f774176c10a2a7",
+       "count": 5,
+       "fir": false
+      },
+      {
+       "itemId": "544fb5454bdc2df8738b456a",
+       "count": 1,
+       "fir": false
+      },
+      {
+       "itemId": "590c639286f774151567fa95",
+       "count": 1,
+       "fir": true
+      }
+     ],
+     "requires": {
+      "stations": [
+       {
+        "stationId": "5d484fe3654e76006657e0ac",
+        "level": 2
+       }
+      ],
+      "traders": [],
+      "skills": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "5d494a0e5b56502f18c98a02",
+   "slug": "library",
+   "name": "图书馆",
+   "levels": [
+    {
+     "level": 1,
+     "constructionTime": 194400,
+     "items": [
+      {
+       "itemId": "5449016a4bdc2d6f028b456f",
+       "count": 400000,
+       "fir": false
+      },
+      {
+       "itemId": "573478bc24597738002c6175",
+       "count": 1,
+       "fir": true
+      },
+      {
+       "itemId": "573474f924597738002c6174",
+       "count": 2,
+       "fir": true
+      },
+      {
+       "itemId": "590c639286f774151567fa95",
+       "count": 8,
+       "fir": false
+      },
+      {
+       "itemId": "590c645c86f77412b01304d9",
+       "count": 5,
+       "fir": false
+      },
+      {
+       "itemId": "590c651286f7741e566b6461",
+       "count": 5,
+       "fir": false
+      },
+      {
+       "itemId": "62a09e73af34e73a266d932a",
+       "count": 1,
+       "fir": true
+      }
+     ],
+     "requires": {
+      "stations": [
+       {
+        "stationId": "5d484fd6654e76051d3cc791",
+        "level": 3
+       }
+      ],
+      "traders": [],
+      "skills": [
+       {
+        "name": "藏身处管理",
+        "level": 5
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "5d494a175b56502f18c98a04",
+   "slug": "scav-case",
+   "name": "Scav宝箱",
+   "levels": [
+    {
+     "level": 1,
+     "constructionTime": 288000,
+     "items": [
+      {
+       "itemId": "59e3639286f7741777737013",
+       "count": 3,
+       "fir": true
+      },
+      {
+       "itemId": "5d235a5986f77443f6329bc6",
+       "count": 6,
+       "fir": true
+      },
+      {
+       "itemId": "5734758f24597738025ee253",
+       "count": 8,
+       "fir": true
+      },
+      {
+       "itemId": "59faf7ca86f7740dbe19f6c2",
+       "count": 4,
+       "fir": true
+      },
+      {
+       "itemId": "5d1b376e86f774252519444e",
+       "count": 3,
+       "fir": true
+      },
+      {
+       "itemId": "5b7c710788a4506dec015957",
+       "count": 1,
+       "fir": false
+      },
+      {
+       "itemId": "5bc9bc53d4351e00367fbcee",
+       "count": 1,
+       "fir": true
+      }
+     ],
+     "requires": {
+      "stations": [
+       {
+        "stationId": "5d484fdf654e7600691aadf8",
+        "level": 2
+       }
+      ],
+      "traders": [],
+      "skills": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "5d494a205b56502f18c98a06",
+   "slug": "illumination",
+   "name": "照明",
+   "levels": [
+    {
+     "level": 1,
+     "constructionTime": 0,
+     "items": [
+      {
+       "itemId": "5449016a4bdc2d6f028b456f",
+       "count": 10000,
+       "fir": false
+      },
+      {
+       "itemId": "56742c284bdc2d98058b456d",
+       "count": 1,
+       "fir": false
+      }
+     ],
+     "requires": {
+      "stations": [],
+      "traders": [],
+      "skills": []
+     }
+    },
+    {
+     "level": 2,
+     "constructionTime": 0,
+     "items": [
+      {
+       "itemId": "5d1b392c86f77425243e98fe",
+       "count": 14,
+       "fir": false
+      },
+      {
+       "itemId": "5c06779c86f77426e00dd782",
+       "count": 10,
+       "fir": false
+      }
+     ],
+     "requires": {
+      "stations": [
+       {
+        "stationId": "5d3b396e33c48f02b81cd9f3",
+        "level": 1
+       },
+       {
+        "stationId": "5d494a205b56502f18c98a06",
+        "level": 1
+       }
+      ],
+      "traders": [],
+      "skills": []
+     }
+    },
+    {
+     "level": 3,
+     "constructionTime": 21600,
+     "items": [
+      {
+       "itemId": "5449016a4bdc2d6f028b456f",
+       "count": 50000,
+       "fir": false
+      },
+      {
+       "itemId": "5c06782b86f77426df5407d2",
+       "count": 7,
+       "fir": true
+      },
+      {
+       "itemId": "5c06779c86f77426e00dd782",
+       "count": 12,
+       "fir": false
+      },
+      {
+       "itemId": "590a3cd386f77436f20848cb",
+       "count": 12,
+       "fir": false
+      }
+     ],
+     "requires": {
+      "stations": [
+       {
+        "stationId": "5d3b396e33c48f02b81cd9f3",
+        "level": 2
+       },
+       {
+        "stationId": "5d484fda654e7600681d9315",
+        "level": 1
+       },
+       {
+        "stationId": "5d494a205b56502f18c98a06",
+        "level": 2
+       }
+      ],
+      "traders": [],
+      "skills": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "5d494a295b56502f18c98a08",
+   "slug": "hall-of-fame",
+   "name": "荣耀展柜",
+   "levels": [
+    {
+     "level": 1,
+     "constructionTime": 43207,
+     "items": [
+      {
+       "itemId": "5d1b31ce86f7742523398394",
+       "count": 1,
+       "fir": true
+      },
+      {
+       "itemId": "5e2af47786f7746d404f3aaa",
+       "count": 5,
+       "fir": false
+      },
+      {
+       "itemId": "59e3658a86f7741776641ac4",
+       "count": 1,
+       "fir": true
+      },
+      {
+       "itemId": "5d1b392c86f77425243e98fe",
+       "count": 5,
+       "fir": false
+      },
+      {
+       "itemId": "590c31c586f774245e3141b2",
+       "count": 5,
+       "fir": false
+      },
+      {
+       "itemId": "5734795124597738002c6176",
+       "count": 5,
+       "fir": false
+      }
+     ],
+     "requires": {
+      "stations": [
+       {
+        "stationId": "637b39f02e873739ec490215",
+        "level": 6
+       },
+       {
+        "stationId": "5d494a205b56502f18c98a06",
+        "level": 2
+       }
+      ],
+      "traders": [],
+      "skills": []
+     }
+    },
+    {
+     "level": 2,
+     "constructionTime": 64800,
+     "items": [
+      {
+       "itemId": "590c639286f774151567fa95",
+       "count": 1,
+       "fir": true
+      },
+      {
+       "itemId": "5af04b6486f774195a3ebb49",
+       "count": 1,
+       "fir": true
+      },
+      {
+       "itemId": "590c2e1186f77425357b6124",
+       "count": 1,
+       "fir": true
+      },
+      {
+       "itemId": "5bc9bc53d4351e00367fbcee",
+       "count": 1,
+       "fir": true
+      },
+      {
+       "itemId": "590a3cd386f77436f20848cb",
+       "count": 10,
+       "fir": false
+      },
+      {
+       "itemId": "59e35ef086f7741777737012",
+       "count": 6,
+       "fir": false
+      },
+      {
+       "itemId": "57347c1124597737fb1379e3",
+       "count": 3,
+       "fir": false
+      },
+      {
+       "itemId": "590c346786f77423e50ed342",
+       "count": 5,
+       "fir": false
+      },
+      {
+       "itemId": "5e2af22086f7746d3f3c33fa",
+       "count": 2,
+       "fir": false
+      }
+     ],
+     "requires": {
+      "stations": [
+       {
+        "stationId": "5d494a295b56502f18c98a08",
+        "level": 1
+       }
+      ],
+      "traders": [],
+      "skills": []
+     }
+    },
+    {
+     "level": 3,
+     "constructionTime": 86400,
+     "items": [
+      {
+       "itemId": "62a0a0bb621468534a797ad5",
+       "count": 1,
+       "fir": true
+      },
+      {
+       "itemId": "59e35de086f7741778269d84",
+       "count": 1,
+       "fir": true
+      },
+      {
+       "itemId": "59e3639286f7741777737013",
+       "count": 1,
+       "fir": true
+      },
+      {
+       "itemId": "590a3cd386f77436f20848cb",
+       "count": 15,
+       "fir": false
+      },
+      {
+       "itemId": "5e2af29386f7746d4159f077",
+       "count": 3,
+       "fir": true
+      },
+      {
+       "itemId": "57347cd0245977445a2d6ff1",
+       "count": 6,
+       "fir": false
+      },
+      {
+       "itemId": "61bf7b6302b3924be92fa8c3",
+       "count": 15,
+       "fir": false
+      },
+      {
+       "itemId": "59e36c6f86f774176c10a2a7",
+       "count": 5,
+       "fir": false
+      }
+     ],
+     "requires": {
+      "stations": [
+       {
+        "stationId": "5d494a295b56502f18c98a08",
+        "level": 2
+       }
+      ],
+      "traders": [],
+      "skills": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "5d494a315b56502f18c98a0a",
+   "slug": "air-filtering-unit",
+   "name": "空气过滤单元",
+   "levels": [
+    {
+     "level": 1,
+     "constructionTime": 172800,
+     "items": [
+      {
+       "itemId": "5696686a4bdc2da3298b456a",
+       "count": 25000,
+       "fir": false
+      },
+      {
+       "itemId": "5d0378d486f77420421a5ff4",
+       "count": 5,
+       "fir": false
+      },
+      {
+       "itemId": "590c595c86f7747884343ad7",
+       "count": 5,
+       "fir": true
+      },
+      {
+       "itemId": "619cbf476b8a1b37a54eebf8",
+       "count": 10,
+       "fir": false
+      }
+     ],
+     "requires": {
+      "stations": [
+       {
+        "stationId": "5d3b396e33c48f02b81cd9f3",
+        "level": 3
+       },
+       {
+        "stationId": "5d473c1e081959000e530190",
+        "level": 3
+       }
+      ],
+      "traders": [],
+      "skills": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "5d494a385b56502f18c98a0c",
+   "slug": "solar-power",
+   "name": "太阳能",
+   "levels": [
+    {
+     "level": 1,
+     "constructionTime": 259200,
+     "items": [
+      {
+       "itemId": "569668774bdc2da2298b4568",
+       "count": 25000,
+       "fir": false
+      },
+      {
+       "itemId": "5d0375ff86f774186372f685",
+       "count": 10,
+       "fir": false
+      },
+      {
+       "itemId": "5d03775b86f774203e7e0c4b",
+       "count": 6,
+       "fir": false
+      },
+      {
+       "itemId": "5d0378d486f77420421a5ff4",
+       "count": 10,
+       "fir": false
+      },
+      {
+       "itemId": "5d1b304286f774253763a528",
+       "count": 3,
+       "fir": true
+      },
+      {
+       "itemId": "6389c85357baa773a825b356",
+       "count": 1,
+       "fir": false
+      }
+     ],
+     "requires": {
+      "stations": [
+       {
+        "stationId": "5d3b396e33c48f02b81cd9f3",
+        "level": 3
+       },
+       {
+        "stationId": "5d484fda654e7600681d9315",
+        "level": 3
+       }
+      ],
+      "traders": [],
+      "skills": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "5d494a3f5b56502f18c98a0e",
+   "slug": "booze-generator",
+   "name": "酿酒处",
+   "levels": [
+    {
+     "level": 1,
+     "constructionTime": 172800,
+     "items": [
+      {
+       "itemId": "5d1b39a386f774252339976f",
+       "count": 10,
+       "fir": false
+      },
+      {
+       "itemId": "5d1b32c186f774252167a530",
+       "count": 2,
+       "fir": true
+      },
+      {
+       "itemId": "5d1b327086f7742525194449",
+       "count": 2,
+       "fir": true
+      },
+      {
+       "itemId": "59e35cbb86f7741778269d83",
+       "count": 10,
+       "fir": false
+      },
+      {
+       "itemId": "619cbfccbedcde2f5b3f7bdd",
+       "count": 1,
+       "fir": true
+      },
+      {
+       "itemId": "5d1c774f86f7746d6620f8db",
+       "count": 5,
+       "fir": false
+      },
+      {
+       "itemId": "61bf7b6302b3924be92fa8c3",
+       "count": 5,
+       "fir": false
+      }
+     ],
+     "requires": {
+      "stations": [
+       {
+        "stationId": "5d484fc8654e760065037abf",
+        "level": 3
+       },
+       {
+        "stationId": "5d484fd1654e76006732bf2e",
+        "level": 3
+       }
+      ],
+      "traders": [],
+      "skills": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "5d494a445b56502f18c98a10",
+   "slug": "bitcoin-farm",
+   "name": "比特币矿场",
+   "levels": [
+    {
+     "level": 1,
+     "constructionTime": 122400,
+     "items": [
+      {
+       "itemId": "5734779624597737e04bf329",
+       "count": 15,
+       "fir": false
+      },
+      {
+       "itemId": "57347c2e24597744902c94a1",
+       "count": 10,
+       "fir": true
+      },
+      {
+       "itemId": "59e36c6f86f774176c10a2a7",
+       "count": 15,
+       "fir": false
+      },
+      {
+       "itemId": "5c05300686f7746dce784e5d",
+       "count": 2,
+       "fir": false
+      },
+      {
+       "itemId": "57347cd0245977445a2d6ff1",
+       "count": 10,
+       "fir": false
+      }
+     ],
+     "requires": {
+      "stations": [
+       {
+        "stationId": "5d484fdf654e7600691aadf8",
+        "level": 2
+       }
+      ],
+      "traders": [],
+      "skills": []
+     }
+    },
+    {
+     "level": 2,
+     "constructionTime": 180000,
+     "items": [
+      {
+       "itemId": "5734779624597737e04bf329",
+       "count": 15,
+       "fir": false
+      },
+      {
+       "itemId": "57347c2e24597744902c94a1",
+       "count": 10,
+       "fir": false
+      },
+      {
+       "itemId": "590a3b0486f7743954552bdb",
+       "count": 15,
+       "fir": true
+      },
+      {
+       "itemId": "5d1b313086f77425227d1678",
+       "count": 10,
+       "fir": false
+      },
+      {
+       "itemId": "5d0378d486f77420421a5ff4",
+       "count": 5,
+       "fir": false
+      }
+     ],
+     "requires": {
+      "stations": [
+       {
+        "stationId": "5d494a445b56502f18c98a10",
+        "level": 1
+       },
+       {
+        "stationId": "5d3b396e33c48f02b81cd9f3",
+        "level": 3
+       }
+      ],
+      "traders": [],
+      "skills": []
+     }
+    },
+    {
+     "level": 3,
+     "constructionTime": 381600,
+     "items": [
+      {
+       "itemId": "5734779624597737e04bf329",
+       "count": 25,
+       "fir": true
+      },
+      {
+       "itemId": "5d1b39a386f774252339976f",
+       "count": 15,
+       "fir": false
+      },
+      {
+       "itemId": "5d1b2fa286f77425227d1674",
+       "count": 10,
+       "fir": false
+      },
+      {
+       "itemId": "5d1b327086f7742525194449",
+       "count": 10,
+       "fir": false
+      },
+      {
+       "itemId": "5d03794386f77420415576f5",
+       "count": 2,
+       "fir": false
+      }
+     ],
+     "requires": {
+      "stations": [
+       {
+        "stationId": "5d494a445b56502f18c98a10",
+        "level": 2
+       },
+       {
+        "stationId": "5d494a385b56502f18c98a0c",
+        "level": 1
+       },
+       {
+        "stationId": "5d484fc8654e760065037abf",
+        "level": 3
+       }
+      ],
+      "traders": [],
+      "skills": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "5df8a81f8f77747fcf5f5702",
+   "slug": "christmas-tree",
+   "name": "圣诞树",
+   "levels": [
+    {
+     "level": 1,
+     "constructionTime": 0,
+     "items": [
+      {
+       "itemId": "5df8a77486f77412672a1e3f",
+       "count": 1,
+       "fir": true
+      },
+      {
+       "itemId": "5df8a72c86f77412640e2e83",
+       "count": 1,
+       "fir": true
+      },
+      {
+       "itemId": "5df8a6a186f77412640e2e80",
+       "count": 1,
+       "fir": true
+      }
+     ],
+     "requires": {
+      "stations": [
+       {
+        "stationId": "5d3b396e33c48f02b81cd9f3",
+        "level": 1
+       }
+      ],
+      "traders": [],
+      "skills": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "6377a9b9a93bde8fa30eb79a",
+   "slug": "gym",
+   "name": "健身区",
+   "levels": [
+    {
+     "level": 1,
+     "constructionTime": 14400,
+     "items": [
+      {
+       "itemId": "590c2e1186f77425357b6124",
+       "count": 1,
+       "fir": true
+      },
+      {
+       "itemId": "59e35de086f7741778269d84",
+       "count": 1,
+       "fir": true
+      },
+      {
+       "itemId": "5d40419286f774318526545f",
+       "count": 1,
+       "fir": true
+      },
+      {
+       "itemId": "57347c77245977448d35f6e2",
+       "count": 5,
+       "fir": false
+      },
+      {
+       "itemId": "57347c5b245977448d35f6e1",
+       "count": 5,
+       "fir": false
+      },
+      {
+       "itemId": "590c5bbd86f774785762df04",
+       "count": 1,
+       "fir": false
+      },
+      {
+       "itemId": "5734795124597738002c6176",
+       "count": 5,
+       "fir": false
+      }
+     ],
+     "requires": {
+      "stations": [
+       {
+        "stationId": "637b39f02e873739ec490215",
+        "level": 6
+       },
+       {
+        "stationId": "5d494a205b56502f18c98a06",
+        "level": 2
+       },
+       {
+        "stationId": "5d473c1e081959000e530190",
+        "level": 2
+       }
+      ],
+      "traders": [],
+      "skills": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "637b39f02e873739ec490215",
+   "slug": "defective-wall",
+   "name": "易碎墙",
+   "levels": [
+    {
+     "level": 1,
+     "constructionTime": 0,
+     "items": [],
+     "requires": {
+      "stations": [
+       {
+        "stationId": "5d484fcd654e7668ec2ec322",
+        "level": 1
+       },
+       {
+        "stationId": "5d484fc8654e760065037abf",
+        "level": 1
+       }
+      ],
+      "traders": [],
+      "skills": []
+     }
+    },
+    {
+     "level": 2,
+     "constructionTime": 43200,
+     "items": [],
+     "requires": {
+      "stations": [
+       {
+        "stationId": "637b39f02e873739ec490215",
+        "level": 1
+       }
+      ],
+      "traders": [],
+      "skills": []
+     }
+    },
+    {
+     "level": 3,
+     "constructionTime": 86400,
+     "items": [],
+     "requires": {
+      "stations": [
+       {
+        "stationId": "637b39f02e873739ec490215",
+        "level": 2
+       }
+      ],
+      "traders": [],
+      "skills": []
+     }
+    },
+    {
+     "level": 4,
+     "constructionTime": 10800,
+     "items": [
+      {
+       "itemId": "63a0b208f444d32d6f03ea1e",
+       "count": 1,
+       "fir": false
+      }
+     ],
+     "requires": {
+      "stations": [
+       {
+        "stationId": "637b39f02e873739ec490215",
+        "level": 3
+       }
+      ],
+      "traders": [],
+      "skills": []
+     }
+    },
+    {
+     "level": 5,
+     "constructionTime": 10800,
+     "items": [
+      {
+       "itemId": "5d40419286f774318526545f",
+       "count": 1,
+       "fir": false
+      },
+      {
+       "itemId": "590c2e1186f77425357b6124",
+       "count": 1,
+       "fir": false
+      }
+     ],
+     "requires": {
+      "stations": [
+       {
+        "stationId": "637b39f02e873739ec490215",
+        "level": 4
+       }
+      ],
+      "traders": [],
+      "skills": []
+     }
+    },
+    {
+     "level": 6,
+     "constructionTime": 43200,
+     "items": [
+      {
+       "itemId": "59e35cbb86f7741778269d83",
+       "count": 2,
+       "fir": false
+      },
+      {
+       "itemId": "57347c1124597737fb1379e3",
+       "count": 1,
+       "fir": false
+      },
+      {
+       "itemId": "590c2e1186f77425357b6124",
+       "count": 1,
+       "fir": false
+      },
+      {
+       "itemId": "5af04b6486f774195a3ebb49",
+       "count": 1,
+       "fir": false
+      },
+      {
+       "itemId": "61bf7b6302b3924be92fa8c3",
+       "count": 5,
+       "fir": false
+      },
+      {
+       "itemId": "590c346786f77423e50ed342",
+       "count": 1,
+       "fir": false
+      },
+      {
+       "itemId": "5c06779c86f77426e00dd782",
+       "count": 2,
+       "fir": false
+      },
+      {
+       "itemId": "5d1b392c86f77425243e98fe",
+       "count": 2,
+       "fir": false
+      }
+     ],
+     "requires": {
+      "stations": [
+       {
+        "stationId": "637b39f02e873739ec490215",
+        "level": 5
+       }
+      ],
+      "traders": [],
+      "skills": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "63db64cbf9963741dc0d741f",
+   "slug": "weapon-rack",
+   "name": "武器架",
+   "levels": [
+    {
+     "level": 1,
+     "constructionTime": 43200,
+     "items": [
+      {
+       "itemId": "5d1b317c86f7742523398392",
+       "count": 1,
+       "fir": true
+      },
+      {
+       "itemId": "5d40419286f774318526545f",
+       "count": 1,
+       "fir": true
+      },
+      {
+       "itemId": "590a3cd386f77436f20848cb",
+       "count": 5,
+       "fir": false
+      },
+      {
+       "itemId": "590c346786f77423e50ed342",
+       "count": 5,
+       "fir": false
+      },
+      {
+       "itemId": "57347c5b245977448d35f6e1",
+       "count": 15,
+       "fir": false
+      },
+      {
+       "itemId": "5734795124597738002c6176",
+       "count": 5,
+       "fir": false
+      },
+      {
+       "itemId": "590c31c586f774245e3141b2",
+       "count": 5,
+       "fir": false
+      }
+     ],
+     "requires": {
+      "stations": [
+       {
+        "stationId": "5d494a205b56502f18c98a06",
+        "level": 3
+       },
+       {
+        "stationId": "5d484fc0654e76006657e0ab",
+        "level": 2
+       }
+      ],
+      "traders": [
+       {
+        "name": "Mechanic",
+        "value": 2,
+        "type": "level"
+       }
+      ],
+      "skills": []
+     }
+    },
+    {
+     "level": 2,
+     "constructionTime": 64800,
+     "items": [
+      {
+       "itemId": "59e35de086f7741778269d84",
+       "count": 1,
+       "fir": true
+      },
+      {
+       "itemId": "62a0a0bb621468534a797ad5",
+       "count": 1,
+       "fir": true
+      },
+      {
+       "itemId": "590a3cd386f77436f20848cb",
+       "count": 10,
+       "fir": false
+      },
+      {
+       "itemId": "59e35ef086f7741777737012",
+       "count": 10,
+       "fir": false
+      },
+      {
+       "itemId": "57347c1124597737fb1379e3",
+       "count": 10,
+       "fir": false
+      },
+      {
+       "itemId": "5c06779c86f77426e00dd782",
+       "count": 10,
+       "fir": false
+      },
+      {
+       "itemId": "61bf7b6302b3924be92fa8c3",
+       "count": 10,
+       "fir": false
+      },
+      {
+       "itemId": "5d1c819a86f774771b0acd6c",
+       "count": 5,
+       "fir": false
+      },
+      {
+       "itemId": "5e2af22086f7746d3f3c33fa",
+       "count": 3,
+       "fir": false
+      }
+     ],
+     "requires": {
+      "stations": [
+       {
+        "stationId": "5d484fe3654e76006657e0ac",
+        "level": 2
+       },
+       {
+        "stationId": "5d484fda654e7600681d9315",
+        "level": 2
+       },
+       {
+        "stationId": "5d484fc0654e76006657e0ab",
+        "level": 3
+       },
+       {
+        "stationId": "63db64cbf9963741dc0d741f",
+        "level": 1
+       }
+      ],
+      "traders": [],
+      "skills": []
+     }
+    },
+    {
+     "level": 3,
+     "constructionTime": 86400,
+     "items": [
+      {
+       "itemId": "59e35de086f7741778269d84",
+       "count": 1,
+       "fir": true
+      },
+      {
+       "itemId": "590a3cd386f77436f20848cb",
+       "count": 15,
+       "fir": false
+      },
+      {
+       "itemId": "61bf7b6302b3924be92fa8c3",
+       "count": 10,
+       "fir": false
+      },
+      {
+       "itemId": "5e2af29386f7746d4159f077",
+       "count": 5,
+       "fir": true
+      },
+      {
+       "itemId": "5c06779c86f77426e00dd782",
+       "count": 15,
+       "fir": false
+      },
+      {
+       "itemId": "590c35a486f774273531c822",
+       "count": 5,
+       "fir": false
+      },
+      {
+       "itemId": "590c639286f774151567fa95",
+       "count": 1,
+       "fir": true
+      },
+      {
+       "itemId": "5bc9b355d4351e6d1509862a",
+       "count": 1,
+       "fir": true
+      }
+     ],
+     "requires": {
+      "stations": [
+       {
+        "stationId": "5d484fe3654e76006657e0ac",
+        "level": 3
+       },
+       {
+        "stationId": "5d484fda654e7600681d9315",
+        "level": 3
+       },
+       {
+        "stationId": "63db64cbf9963741dc0d741f",
+        "level": 2
+       }
+      ],
+      "traders": [],
+      "skills": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "65e5bb1713227bb7690cea0a",
+   "slug": "gear-rack",
+   "name": "装备架",
+   "levels": [
+    {
+     "level": 1,
+     "constructionTime": 21600,
+     "items": [
+      {
+       "itemId": "544fb5454bdc2df8738b456a",
+       "count": 1,
+       "fir": false
+      },
+      {
+       "itemId": "5e2af47786f7746d404f3aaa",
+       "count": 10,
+       "fir": false
+      },
+      {
+       "itemId": "61bf83814088ec1a363d7097",
+       "count": 1,
+       "fir": true
+      },
+      {
+       "itemId": "590a3cd386f77436f20848cb",
+       "count": 8,
+       "fir": false
+      },
+      {
+       "itemId": "57347c5b245977448d35f6e1",
+       "count": 15,
+       "fir": false
+      },
+      {
+       "itemId": "62a0a098de7ac8199358053b",
+       "count": 1,
+       "fir": true
+      },
+      {
+       "itemId": "59e35de086f7741778269d84",
+       "count": 1,
+       "fir": true
+      },
+      {
+       "itemId": "5449016a4bdc2d6f028b456f",
+       "count": 300000,
+       "fir": false
+      }
+     ],
+     "requires": {
+      "stations": [
+       {
+        "stationId": "637b39f02e873739ec490215",
+        "level": 6
+       },
+       {
+        "stationId": "5d494a205b56502f18c98a06",
+        "level": 2
+       }
+      ],
+      "traders": [
+       {
+        "name": "Ragman",
+        "value": 2,
+        "type": "level"
+       }
+      ],
+      "skills": []
+     }
+    },
+    {
+     "level": 2,
+     "constructionTime": 43200,
+     "items": [
+      {
+       "itemId": "590c311186f77424d1667482",
+       "count": 1,
+       "fir": true
+      },
+      {
+       "itemId": "5e2af4d286f7746d4159f07a",
+       "count": 10,
+       "fir": false
+      },
+      {
+       "itemId": "590a3cd386f77436f20848cb",
+       "count": 12,
+       "fir": false
+      },
+      {
+       "itemId": "590c31c586f774245e3141b2",
+       "count": 8,
+       "fir": false
+      },
+      {
+       "itemId": "590c35a486f774273531c822",
+       "count": 5,
+       "fir": false
+      },
+      {
+       "itemId": "57347c1124597737fb1379e3",
+       "count": 5,
+       "fir": false
+      },
+      {
+       "itemId": "59e35de086f7741778269d84",
+       "count": 1,
+       "fir": true
+      },
+      {
+       "itemId": "5449016a4bdc2d6f028b456f",
+       "count": 800000,
+       "fir": false
+      }
+     ],
+     "requires": {
+      "stations": [
+       {
+        "stationId": "5d494a295b56502f18c98a08",
+        "level": 1
+       },
+       {
+        "stationId": "65e5bb1713227bb7690cea0a",
+        "level": 1
+       }
+      ],
+      "traders": [
+       {
+        "name": "Ragman",
+        "value": 3,
+        "type": "level"
+       }
+      ],
+      "skills": []
+     }
+    },
+    {
+     "level": 3,
+     "constructionTime": 86400,
+     "items": [
+      {
+       "itemId": "60391afc25aff57af81f7085",
+       "count": 1,
+       "fir": true
+      },
+      {
+       "itemId": "62a0a0bb621468534a797ad5",
+       "count": 1,
+       "fir": true
+      },
+      {
+       "itemId": "590a3cd386f77436f20848cb",
+       "count": 15,
+       "fir": false
+      },
+      {
+       "itemId": "5e2af29386f7746d4159f077",
+       "count": 10,
+       "fir": false
+      },
+      {
+       "itemId": "61bf7b6302b3924be92fa8c3",
+       "count": 15,
+       "fir": false
+      },
+      {
+       "itemId": "5e2af41e86f774755a234b67",
+       "count": 10,
+       "fir": false
+      },
+      {
+       "itemId": "591094e086f7747caa7bb2ef",
+       "count": 1,
+       "fir": true
+      },
+      {
+       "itemId": "5449016a4bdc2d6f028b456f",
+       "count": 1200000,
+       "fir": false
+      }
+     ],
+     "requires": {
+      "stations": [
+       {
+        "stationId": "5d494a295b56502f18c98a08",
+        "level": 2
+       },
+       {
+        "stationId": "65e5bb1713227bb7690cea0a",
+        "level": 2
+       }
+      ],
+      "traders": [
+       {
+        "name": "Ragman",
+        "value": 4,
+        "type": "level"
+       }
+      ],
+      "skills": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "667298e75ea6b4493c08f266",
+   "slug": "cultist-circle",
+   "name": "仪式圈",
+   "levels": [
+    {
+     "level": 1,
+     "constructionTime": 3600,
+     "items": [
+      {
+       "itemId": "5b4391a586f7745321235ab2",
+       "count": 1,
+       "fir": false
+      },
+      {
+       "itemId": "590c2c9c86f774245b1f03f2",
+       "count": 1,
+       "fir": true
+      },
+      {
+       "itemId": "5e2af37686f774755a234b65",
+       "count": 1,
+       "fir": true
+      },
+      {
+       "itemId": "62a09ee4cf4a99369e262453",
+       "count": 3,
+       "fir": true
+      },
+      {
+       "itemId": "5d1b392c86f77425243e98fe",
+       "count": 5,
+       "fir": true
+      },
+      {
+       "itemId": "59e3596386f774176c10a2a2",
+       "count": 1,
+       "fir": true
+      }
+     ],
+     "requires": {
+      "stations": [
+       {
+        "stationId": "5d484fb3654e7600681d9314",
+        "level": 1
+       }
+      ],
+      "traders": [],
+      "skills": []
+     }
+    }
+   ]
+  }
+ ],
+ "items": {
+  "5d1b317c86f7742523398392": {
+   "name": "手摇钻",
+   "shortName": "手钻",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Hand_drill"
+  },
+  "59e35ef086f7741777737012": {
+   "name": "一包螺钉",
+   "shortName": "螺钉",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Pack_of_screws"
+  },
+  "590c5bbd86f774785762df04": {
+   "name": "100毫升WD-40",
+   "shortName": "WD-40",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/WD-40_(100ml)"
+  },
+  "5449016a4bdc2d6f028b456f": {
+   "name": "卢布",
+   "shortName": "卢布",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Roubles"
+  },
+  "590c31c586f774245e3141b2": {
+   "name": "一包钉子",
+   "shortName": "钉子",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Pack_of_nails"
+  },
+  "59e35de086f7741778269d84": {
+   "name": "电钻",
+   "shortName": "电钻",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Electric_drill"
+  },
+  "569668774bdc2da2298b4568": {
+   "name": "欧元",
+   "shortName": "欧元",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Euros"
+  },
+  "57347c5b245977448d35f6e1": {
+   "name": "螺栓",
+   "shortName": "螺栓",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Bolts"
+  },
+  "57347c77245977448d35f6e2": {
+   "name": "螺母",
+   "shortName": "螺母",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Screw_nuts"
+  },
+  "590c35a486f774273531c822": {
+   "name": "Shustrilo发泡密封胶",
+   "shortName": "Shus",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Shustrilo_sealing_foam"
+  },
+  "60391afc25aff57af81f7085": {
+   "name": "棘轮扳手",
+   "shortName": "棘轮",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Ratchet_wrench"
+  },
+  "57347b8b24597737dd42e192": {
+   "name": "经典火柴",
+   "shortName": "火柴",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Classic_matches"
+  },
+  "5e2af2bc86f7746d3f3c33fc": {
+   "name": "Hunter火柴",
+   "shortName": "火柴",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Hunting_matches"
+  },
+  "590a373286f774287540368b": {
+   "name": "固体燃料",
+   "shortName": "固体燃料",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Dry_fuel"
+  },
+  "56742c284bdc2d98058b456d": {
+   "name": "Crickent打火机",
+   "shortName": "Crickent",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Crickent_lighter"
+  },
+  "5d1c774f86f7746d6620f8db": {
+   "name": "螺旋散热器",
+   "shortName": "散热器",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Radiator_helix"
+  },
+  "5c06779c86f77426e00dd782": {
+   "name": "电线",
+   "shortName": "电线",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Bundle_of_wires"
+  },
+  "5d1b313086f77425227d1678": {
+   "name": "相位控制继电器",
+   "shortName": "继电器",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Phase_control_relay"
+  },
+  "619cbf476b8a1b37a54eebf8": {
+   "name": "军用波纹软管",
+   "shortName": "军用波纹软管",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Military_corrugated_tube"
+  },
+  "590a3c0a86f774385a33c450": {
+   "name": "火花塞",
+   "shortName": "火花塞",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Spark_plug"
+  },
+  "5d1b2fa286f77425227d1674": {
+   "name": "电动马达",
+   "shortName": "马达",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Electric_motor"
+  },
+  "619cbfeb6b8a1b37a54eebfa": {
+   "name": "Bulbex剪线器",
+   "shortName": "Bulbex",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Bulbex_cable_cutter"
+  },
+  "57347c2e24597744902c94a1": {
+   "name": "供电单元",
+   "shortName": "PSU",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Power_supply_unit"
+  },
+  "61bf7b6302b3924be92fa8c3": {
+   "name": "金属零件",
+   "shortName": "金属零件",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Metal_spare_parts"
+  },
+  "5733279d245977289b77ec24": {
+   "name": "汽车蓄电池",
+   "shortName": "蓄电池",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Car_battery"
+  },
+  "5734779624597737e04bf329": {
+   "name": "CPU风扇",
+   "shortName": "CPU风扇",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/CPU_fan"
+  },
+  "590a3b0486f7743954552bdb": {
+   "name": "印制电路板",
+   "shortName": "电路板",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Printed_circuit_board"
+  },
+  "590c2c9c86f774245b1f03f2": {
+   "name": "施工用测量卷尺",
+   "shortName": "测量卷尺",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Construction_measuring_tape"
+  },
+  "5af04b6486f774195a3ebb49": {
+   "name": "Elite钳子",
+   "shortName": "钳子",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Pliers_Elite"
+  },
+  "60391b0fb847c71012789415": {
+   "name": "TP-200 砖型TNT",
+   "shortName": "TP-200",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/TP-200_TNT_brick"
+  },
+  "5d1b304286f774253763a528": {
+   "name": "完好的液晶显示屏",
+   "shortName": "LCD",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Working_LCD"
+  },
+  "5d1b2ffd86f77425243e8d17": {
+   "name": "NIXXOR镜头",
+   "shortName": "NIXXOR",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/NIXXOR_lens"
+  },
+  "590c392f86f77444754deb29": {
+   "name": "固态硬盘",
+   "shortName": "SSD",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/SSD_drive"
+  },
+  "5c13cef886f774072e618e82": {
+   "name": "卫生纸",
+   "shortName": "厕纸",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Toilet_paper"
+  },
+  "57347c93245977448d35f6e3": {
+   "name": "牙膏",
+   "shortName": "牙膏",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Toothpaste"
+  },
+  "5c13cd2486f774072c757944": {
+   "name": "肥皂",
+   "shortName": "肥皂",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Soap"
+  },
+  "62a0a098de7ac8199358053b": {
+   "name": "缝纫锥",
+   "shortName": "缝纫锥",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Awl"
+  },
+  "59e35cbb86f7741778269d83": {
+   "name": "波纹软管",
+   "shortName": "软管",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Corrugated_hose"
+  },
+  "5e2af29386f7746d4159f077": {
+   "name": "KEKTAPE管道胶带",
+   "shortName": "KEK",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/KEKTAPE_duct_tape"
+  },
+  "61bf83814088ec1a363d7097": {
+   "name": "针线盒",
+   "shortName": "Krasavch.",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Sewing_kit"
+  },
+  "5d1b327086f7742525194449": {
+   "name": "压力表",
+   "shortName": "压力表",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Pressure_gauge"
+  },
+  "590c2e1186f77425357b6124": {
+   "name": "一套工具",
+   "shortName": "工具",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Toolset"
+  },
+  "590c346786f77423e50ed342": {
+   "name": "Xenomorph发泡密封胶",
+   "shortName": "Xeno",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Xenomorph_sealing_foam"
+  },
+  "57347c1124597737fb1379e3": {
+   "name": "管道胶带",
+   "shortName": "管道胶带",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Duct_tape"
+  },
+  "5d1b3f2d86f774253763b735": {
+   "name": "一次性注射器",
+   "shortName": "注射器",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Disposable_syringe"
+  },
+  "5d1b3a5d86f774252167ba22": {
+   "name": "一堆药",
+   "shortName": "药",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Pile_of_meds"
+  },
+  "544fb25a4bdc2dfb738b4567": {
+   "name": "无菌绷带",
+   "shortName": "绷带",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Aseptic_bandage"
+  },
+  "62a0a043cf4a99369e2624a5": {
+   "name": "OLOLO瓶装复合维生素",
+   "shortName": "维生素",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Bottle_of_OLOLO_Multivitamins"
+  },
+  "5b4335ba86f7744d2837a264": {
+   "name": "医用输血工具",
+   "shortName": "输血工具",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Medical_bloodset"
+  },
+  "59e3606886f77417674759a5": {
+   "name": "盐水溶液",
+   "shortName": "NaCl",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Bottle_of_saline_solution"
+  },
+  "5e831507ea0a7c419c2f9bd9": {
+   "name": "Esmarch止血带",
+   "shortName": "Esmarch",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Esmarch_tourniquet"
+  },
+  "619cc01e0a7c3a1a2731940c": {
+   "name": "医疗工具",
+   "shortName": "医疗工具",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Medical_tools"
+  },
+  "5c0530ee86f774697952d952": {
+   "name": "LEDX皮肤透照仪",
+   "shortName": "LEDX",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/LEDX_Skin_Transilluminator"
+  },
+  "5af0534a86f7743b6f354284": {
+   "name": "检眼镜",
+   "shortName": "检眼镜",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Ophthalmoscope"
+  },
+  "59e36c6f86f774176c10a2a7": {
+   "name": "电源线",
+   "shortName": "电源线",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Power_cord"
+  },
+  "62a09ee4cf4a99369e262453": {
+   "name": "罐装白盐",
+   "shortName": "盐",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Can_of_white_salt"
+  },
+  "590c311186f77424d1667482": {
+   "name": "扳手",
+   "shortName": "扳手",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Wrench"
+  },
+  "59faf98186f774067b6be103": {
+   "name": "碱性换热器表面洗涤剂",
+   "shortName": "碱",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Alkaline_cleaner_for_heat_exchangers"
+  },
+  "5af0484c86f7740f02001f7f": {
+   "name": "罐装 Majaica 咖啡豆",
+   "shortName": "咖啡",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Can_of_Majaica_coffee_beans"
+  },
+  "59e35abd86f7741778269d82": {
+   "name": "碳酸氢钠",
+   "shortName": "小苏打",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Pack_of_sodium_bicarbonate"
+  },
+  "5e2af00086f7746d3f3c33f7": {
+   "name": "Smoked Chimney下水道清洁剂",
+   "shortName": "洁厕灵",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Smoked_Chimney_drain_cleaner"
+  },
+  "5734781f24597737e04bf32a": {
+   "name": "DVD光驱",
+   "shortName": "DVD",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/DVD_drive"
+  },
+  "590a391c86f774385a33c404": {
+   "name": "电磁铁",
+   "shortName": "磁铁",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Magnet"
+  },
+  "590a3cd386f77436f20848cb": {
+   "name": "节能灯泡",
+   "shortName": "节能灯",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Energy-saving_lamp"
+  },
+  "5c06782b86f77426df5407d2": {
+   "name": "电容",
+   "shortName": "电容",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Capacitors"
+  },
+  "5e2aedd986f7746d404f3aa4": {
+   "name": "GreenBat锂电池",
+   "shortName": "GreenBat",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/GreenBat_lithium_battery"
+  },
+  "544fb5454bdc2df8738b456a": {
+   "name": "Leatherman多功能工具钳",
+   "shortName": "工具钳",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Leatherman_Multitool"
+  },
+  "5d1c819a86f774771b0acd6c": {
+   "name": "武器零件",
+   "shortName": "武器零件",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Weapon_parts"
+  },
+  "62a0a0bb621468534a797ad5": {
+   "name": "\"Master\"锉刀套装",
+   "shortName": "Master",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Set_of_files_%22Master%22"
+  },
+  "5bc9b355d4351e6d1509862a": {
+   "name": "#FireKlean牌枪润滑油",
+   "shortName": "#FireKlean",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/FireKlean_gun_lube"
+  },
+  "60391a8b3364dc22b04d0ce5": {
+   "name": "罐装铝热剂",
+   "shortName": "铝热剂",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Can_of_thermite"
+  },
+  "5c12613b86f7743bbe2c3f76": {
+   "name": "情报文件夹",
+   "shortName": "情报",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Intelligence_folder"
+  },
+  "62a0a124de7ac81993580542": {
+   "name": "地形调查地图",
+   "shortName": "地图",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Topographic_survey_maps"
+  },
+  "574eb85c245977648157eec3": {
+   "name": "工厂地图",
+   "shortName": "工厂",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Factory_plan_map"
+  },
+  "590c621186f774138d11ea29": {
+   "name": "加密U盘",
+   "shortName": "U盘",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Secure_Flash_drive"
+  },
+  "590a386e86f77429692b27ab": {
+   "name": "损坏的硬盘",
+   "shortName": "HDD",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Damaged_hard_drive"
+  },
+  "5c052f6886f7746b1e3db148": {
+   "name": "军用COFDM无线信号发射器",
+   "shortName": "SG-C10",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Military_COFDM_Wireless_Signal_Transmitter"
+  },
+  "5c05300686f7746dce784e5d": {
+   "name": "VPX闪存模块",
+   "shortName": "VPX",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/VPX_Flash_Storage_Module"
+  },
+  "62a0a16d0b9d3c46de5b6e97": {
+   "name": "军用闪存装置",
+   "shortName": "军用闪存",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Military_flash_drive"
+  },
+  "5d0375ff86f774186372f685": {
+   "name": "军用电缆",
+   "shortName": "军用电缆",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Military_cable"
+  },
+  "61bf7c024770ee6f9c6b8b53": {
+   "name": "加密磁带盒",
+   "shortName": "加密磁带",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Secure_magnetic_tape_cassette"
+  },
+  "6389c7f115805221fb410466": {
+   "name": "GPS信号放大单元",
+   "shortName": "GPS放大器",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Far-forward_GPS_Signal_Amplifier_Unit"
+  },
+  "5e2af22086f7746d3f3c33fa": {
+   "name": "Poxeram冷焊膏",
+   "shortName": "Poxeram",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Tube_of_Poxeram_cold_welding"
+  },
+  "5b4391a586f7745321235ab2": {
+   "name": "WIFI摄像头",
+   "shortName": "摄像头",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/WI-FI_Camera"
+  },
+  "590c639286f774151567fa95": {
+   "name": "技术指导文件",
+   "shortName": "手册",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Tech_manual"
+  },
+  "573478bc24597738002c6175": {
+   "name": "马雕像",
+   "shortName": "马雕",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Horse_figurine"
+  },
+  "573474f924597738002c6174": {
+   "name": "项链",
+   "shortName": "项链",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Chainlet"
+  },
+  "590c645c86f77412b01304d9": {
+   "name": "日记",
+   "shortName": "日记",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Diary"
+  },
+  "590c651286f7741e566b6461": {
+   "name": "袖珍日记",
+   "shortName": "日记",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Slim_diary"
+  },
+  "62a09e73af34e73a266d932a": {
+   "name": "BakeEzy烹饪书",
+   "shortName": "BakeEzy",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/BakeEzy_cook_book"
+  },
+  "59e3639286f7741777737013": {
+   "name": "青铜狮雕",
+   "shortName": "狮雕",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Bronze_lion_figurine"
+  },
+  "5d235a5986f77443f6329bc6": {
+   "name": "黄金骷髅指环",
+   "shortName": "骷髅指环",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Gold_skull_ring"
+  },
+  "5734758f24597738025ee253": {
+   "name": "金项链",
+   "shortName": "金链",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Golden_neck_chain"
+  },
+  "59faf7ca86f7740dbe19f6c2": {
+   "name": "劳力土潜水金腕表",
+   "shortName": "劳力土",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Roler_Submariner_gold_wrist_watch"
+  },
+  "5d1b376e86f774252519444e": {
+   "name": "“凶狠跑刀崽”私酒",
+   "shortName": "私酒",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Bottle_of_Fierce_Hatchling_moonshine"
+  },
+  "5b7c710788a4506dec015957": {
+   "name": "幸运Scav垃圾箱",
+   "shortName": "幸运Scav垃圾箱",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Lucky_Scav_Junk_box"
+  },
+  "5bc9bc53d4351e00367fbcee": {
+   "name": "金公鸡塑像",
+   "shortName": "金鸡",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Golden_rooster_figurine"
+  },
+  "5d1b392c86f77425243e98fe": {
+   "name": "电灯泡",
+   "shortName": "灯泡",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Light_bulb"
+  },
+  "5d1b31ce86f7742523398394": {
+   "name": "圆嘴钳",
+   "shortName": "R形钳",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Round_pliers"
+  },
+  "5e2af47786f7746d404f3aaa": {
+   "name": "绒布布料",
+   "shortName": "绒布",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Fleece_fabric"
+  },
+  "59e3658a86f7741776641ac4": {
+   "name": "猫雕像",
+   "shortName": "猫雕",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Cat_figurine"
+  },
+  "5734795124597738002c6176": {
+   "name": "绝缘胶带",
+   "shortName": "胶带",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Insulating_tape"
+  },
+  "57347cd0245977445a2d6ff1": {
+   "name": "T形插座",
+   "shortName": "T-Plug",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/T-Shaped_plug"
+  },
+  "5696686a4bdc2da3298b456a": {
+   "name": "美元",
+   "shortName": "美元",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Dollars"
+  },
+  "5d0378d486f77420421a5ff4": {
+   "name": "军用电源滤波器",
+   "shortName": "滤波器",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Military_power_filter"
+  },
+  "590c595c86f7747884343ad7": {
+   "name": "防毒面具滤罐",
+   "shortName": "滤罐",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Gas_mask_air_filter"
+  },
+  "5d03775b86f774203e7e0c4b": {
+   "name": "相控阵单元",
+   "shortName": "AESA",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Phased_array_element"
+  },
+  "6389c85357baa773a825b356": {
+   "name": "直流变压器",
+   "shortName": "变压器",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Advanced_current_converter"
+  },
+  "5d1b39a386f774252339976f": {
+   "name": "硅胶管",
+   "shortName": "管子",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Silicone_tube"
+  },
+  "5d1b32c186f774252167a530": {
+   "name": "模拟温度计",
+   "shortName": "温度计",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Analog_thermometer"
+  },
+  "619cbfccbedcde2f5b3f7bdd": {
+   "name": "管道扳手",
+   "shortName": "管道扳手",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Pipe_grip_wrench"
+  },
+  "5d03794386f77420415576f5": {
+   "name": "6-STEN-140-M军用电池",
+   "shortName": "坦克电池",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/6-STEN-140-M_military_battery"
+  },
+  "5df8a77486f77412672a1e3f": {
+   "name": "圣诞树装饰球（紫）",
+   "shortName": "紫球",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Christmas_tree_ornament_(Violet)"
+  },
+  "5df8a72c86f77412640e2e83": {
+   "name": "圣诞树装饰球（银）",
+   "shortName": "银球",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Christmas_tree_ornament_(Silver)"
+  },
+  "5df8a6a186f77412640e2e80": {
+   "name": "圣诞树装饰球（红）",
+   "shortName": "红球",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Christmas_tree_ornament_(Red)"
+  },
+  "5d40419286f774318526545f": {
+   "name": "金属切割剪刀",
+   "shortName": "切割剪刀",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Metal_cutting_scissors"
+  },
+  "63a0b208f444d32d6f03ea1e": {
+   "name": "Fierce Blow重击锤",
+   "shortName": "重击锤",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Fierce_Blow_sledgehammer"
+  },
+  "5e2af4d286f7746d4159f07a": {
+   "name": "芳纶纤维布料",
+   "shortName": "芳纶布",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Aramid_fiber_fabric"
+  },
+  "5e2af41e86f774755a234b67": {
+   "name": "Cordura聚酰胺面料",
+   "shortName": "Cordura面料",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Cordura_polyamide_fabric"
+  },
+  "591094e086f7747caa7bb2ef": {
+   "name": "防弹衣维修套件",
+   "shortName": "护甲维修套件",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/Body_armor_repair_kit"
+  },
+  "5e2af37686f774755a234b65": {
+   "name": "SurvL幸存者打火机",
+   "shortName": "SurvL",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/SurvL_Survivor_Lighter"
+  },
+  "59e3596386f774176c10a2a2": {
+   "name": "Paid杀蟑剂",
+   "shortName": "Paid",
+   "wikiLink": "https://escapefromtarkov.fandom.com/wiki/PAID_AntiRoach_spray"
+  }
+ }
+}

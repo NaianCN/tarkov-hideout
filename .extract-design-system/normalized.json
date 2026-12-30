@@ -1,0 +1,45 @@
+{
+  "source": {
+    "url": "https://www.escapefromtarkov.com/",
+    "extractedAt": "2026-10-31T04:33:18.539Z",
+    "extractor": "dembrandt"
+  },
+  "colors": {
+    "palette": [],
+    "cssVariables": {}
+  },
+  "typography": {
+    "headingFont": "Bender",
+    "bodyFont": "Bender"
+  },
+  "spacing": {
+    "scale": [
+      "1px",
+      "2px",
+      "3px",
+      "5px",
+      "7px",
+      "8px",
+      "9px",
+      "10px",
+      "11px",
+      "15px",
+      "20px",
+      "21px",
+      "22px",
+      "27px",
+      "30px",
+      "31px",
+      "50px",
+      "100px",
+      "210px",
+      "280px"
+    ]
+  },
+  "radius": {
+    "scale": []
+  },
+  "shadows": {
+    "scale": []
+  }
+}

@@ -1,0 +1,42 @@
+:root {
+  --font-heading: Bender;
+  --font-body: Bender;
+  --space-1: 1px;
+  --space-2: 2px;
+  --space-3: 3px;
+  --space-4: 5px;
+  --space-5: 7px;
+  --space-6: 8px;
+  --space-7: 9px;
+  --space-8: 10px;
+  --space-9: 11px;
+  --space-10: 15px;
+  --space-11: 20px;
+  --space-12: 21px;
+  --space-13: 22px;
+  --space-14: 27px;
+  --space-15: 30px;
+  --space-16: 31px;
+  --space-17: 50px;
+  --space-18: 100px;
+  --space-19: 210px;
+  --space-20: 280px;
+  /* 以下由 raw.json 补入：提取工具的 normalized 步骤漏掉了这些值 */
+  --color-page-bg: #131414;
+  --color-text: #c2cdcd;
+  --color-link-bright: #eefbff;
+  --color-link-muted: #858d8d;
+  --color-hover-1: #d8e4e6;
+  --color-hover-2: #bdd6c0;
+  --color-button-face: #b5ced4;
+  --color-button-hover-bg: #202121;
+  --color-button-hover-border: #404444;
+  --color-border-dark: #1c2023;
+  --color-border-divider: #2e2f2f;
+  --radius-1: 1px;
+  --radius-2: 2px;
+  --radius-3: 3px;
+  --radius-4: 5px;
+  --shadow-1: rgb(0, 0, 0) -1px 1px 4px 0px;
+  --shadow-2: rgb(19, 20, 20) 0px 3px 6px 0px;
+}
