@@ -10,7 +10,17 @@ import {
   type MarketData,
   type MarketItem,
 } from '../../lib/market';
-import { ItemCell, ItemPriceDetail, nextSort, rub, SortHeader, SortSelect, usePaged, type Sort } from './shared';
+import {
+  ItemCell,
+  ItemPriceDetail,
+  nextSort,
+  rub,
+  SortHeader,
+  SortSelect,
+  usePaged,
+  useViewState,
+  type Sort,
+} from './shared';
 
 type SortKey = 'name' | 'best' | 'perCell';
 
@@ -25,17 +35,9 @@ const perCellSell = (item: MarketItem) => {
   return best && hasReliableSize(item) ? pricePerCell(best.price, item) : null;
 };
 
-export function TraderSell({
-  data,
-  query,
-  playerLevel,
-}: {
-  data: MarketData;
-  query: string;
-  playerLevel: number;
-}) {
-  const [traderId, setTraderId] = useState('');
-  const [sort, setSort] = useState<Sort<SortKey>>({ key: 'best', direction: 'desc' });
+export function TraderSell({ data, query, playerLevel }: { data: MarketData; query: string; playerLevel: number }) {
+  const [traderId, setTraderId] = useViewState('trader', '');
+  const [sort, setSort] = useViewState<Sort<SortKey>>('sort', { key: 'best', direction: 'desc' });
   const [openId, setOpenId] = useState<string | null>(null);
 
   const rows = useMemo(() => {

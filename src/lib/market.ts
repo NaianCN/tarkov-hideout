@@ -94,16 +94,27 @@ export interface LadderOptions {
   fleaMinLevel: number;
   /** 挂单太少的跳蚤价不算，物品改用商人收购价 */
   ignoreThinOffers?: boolean;
+  freshnessReference?: string;
+  metric?: 'perCell' | 'flea' | 'sell' | 'net';
+  listing?: ListingOptions;
 }
 
 /** 跳蚤最低价低于商人最高收购价时用商人价，否则用跳蚤最低价；等级不够的跳蚤价不算 */
 export function ladderPrice(
   item: MarketItem,
-  { playerLevel, fleaMinLevel, ignoreThinOffers = false }: LadderOptions,
+  { playerLevel, fleaMinLevel, ignoreThinOffers = false, freshnessReference, metric, listing }: LadderOptions,
 ): { price: number; source: PriceSource } | null {
   const access = fleaAccess(item, playerLevel, fleaMinLevel);
-  const flea = access.kind === 'available' && !(ignoreThinOffers && isThin(item.flea!)) ? access.price : null;
+  const stale = freshnessReference && item.flea && isStale(item.flea, freshnessReference);
+  const flea = !stale && access.kind === 'available' && !(ignoreThinOffers && isThin(item.flea!)) ? access.price : null;
   const trader = bestSell(item);
+  if (metric === 'sell')
+    return trader ? { price: trader.price, source: { kind: 'trader', traderId: trader.traderId } } : null;
+  if (metric === 'flea') return flea === null ? null : { price: flea, source: { kind: 'flea' } };
+  if (metric === 'net') {
+    if (!listing || !canListOnFlea(item) || flea === null) return null;
+    return { price: listingNet(item.basePrice, flea, listing), source: { kind: 'flea' } };
+  }
   if (flea === null && !trader) return null;
   if (flea !== null && (!trader || flea >= trader.price)) return { price: flea, source: { kind: 'flea' } };
   return { price: trader!.price, source: { kind: 'trader', traderId: trader!.traderId } };
@@ -115,17 +126,21 @@ export interface LadderRow {
   price: number;
   source: PriceSource;
   perCell: number;
+  score: number;
 }
 
-/** 按单格价从高到低排名；名次在搜索和筛选之前算好，筛选后不变 */
+/** 按所选指标排名，搜索时保留范围内的原名次 */
 export function ladderRows(items: MarketItem[], options: LadderOptions): LadderRow[] {
   const rows: Omit<LadderRow, 'rank'>[] = [];
   for (const item of items) {
-    if (!hasReliableSize(item)) continue;
+    const byCell = !options.metric || options.metric === 'perCell';
+    if (byCell && !hasReliableSize(item)) continue;
     const result = ladderPrice(item, options);
-    if (result) rows.push({ item, ...result, perCell: pricePerCell(result.price, item) });
+    if (!result) continue;
+    const perCell = pricePerCell(result.price, item);
+    rows.push({ item, ...result, perCell, score: byCell ? perCell : result.price });
   }
-  rows.sort((a, b) => b.perCell - a.perCell || compareNames(a.item, b.item));
+  rows.sort((a, b) => b.score - a.score || compareNames(a.item, b.item));
   return rows.map((row, index) => ({ ...row, rank: index + 1 }));
 }
 
@@ -163,19 +178,6 @@ export function sortByName<T>(rows: T[], direction: SortDirection, byName: (a: T
   return [...rows].sort((a, b) => byName(a, b) * (direction === 'asc' ? 1 : -1));
 }
 
-export function orderedCategories(categories: MarketCategory[]) {
-  const result: { category: MarketCategory; depth: number }[] = [];
-  const visit = (parentId: string | null, depth: number) => {
-    for (const category of categories) {
-      if (category.parentId !== parentId) continue;
-      result.push({ category, depth });
-      visit(category.id, depth + 1);
-    }
-  };
-  visit(null, 0);
-  return result;
-}
-
 /** 分类和它的全部下级；“其他”只对应没有分类的物品 */
 export function categoryScope(categories: MarketCategory[], id: string): Set<string> {
   const scope = new Set([id]);
@@ -205,39 +207,42 @@ export interface CategoryTopGroup {
   categories: CategoryTop[];
 }
 
-/**
- * 每个二级分类（如“电子产品”）单格价最高的几个物品，按大类分组；没有下级的大类自己算一个分类。
- * rows 来自 ladderRows，已按单格价从高到低排好，名次沿用总天梯。
- */
-export function categoryTops(categories: MarketCategory[], rows: LadderRow[], limit = 3): CategoryTopGroup[] {
+// 按目标层级归组。较浅的叶子、直接挂在父类的物品也各自保留。
+export function categoryTops(
+  categories: MarketCategory[],
+  rows: LadderRow[],
+  limit = 3,
+  depth = 2,
+): CategoryTopGroup[] {
   const byId = new Map(categories.map((c) => [c.id, c]));
-  // 物品所在分类往上找，停在大类的直接下级
-  const bucketOf = (categoryId: string | null) => {
-    let current = categoryId ? byId.get(categoryId) : undefined;
-    while (current?.parentId) {
+  const groups = new Map<string, CategoryTopGroup>();
+  const buckets = new Map<string, CategoryTop>();
+  for (const row of rows) {
+    let current = byId.get(row.item.categoryId ?? OTHER_CATEGORY);
+    if (!current) continue;
+    const path = [current];
+    while (current.parentId) {
       const parent = byId.get(current.parentId);
-      if (!parent?.parentId) return current;
+      if (!parent) break;
+      path.unshift(parent);
       current = parent;
     }
-    return current;
-  };
-  const buckets = new Map<string, LadderRow[]>();
-  for (const row of rows) {
-    const bucket = bucketOf(row.item.categoryId);
-    if (!bucket) continue;
-    const list = buckets.get(bucket.id) ?? [];
-    if (list.length < limit) list.push(row);
-    buckets.set(bucket.id, list);
+    const root = path[0];
+    const category = path[Math.min(depth, path.length) - 1];
+    let group = groups.get(root.id);
+    if (!group) {
+      group = { root, categories: [] };
+      groups.set(root.id, group);
+    }
+    let bucket = buckets.get(category.id);
+    if (!bucket) {
+      bucket = { category, rows: [] };
+      buckets.set(category.id, bucket);
+      group.categories.push(bucket);
+    }
+    if (bucket.rows.length < limit) bucket.rows.push(row);
   }
-  const groups: CategoryTopGroup[] = [];
-  for (const root of categories.filter((c) => !c.parentId)) {
-    const children = categories.filter((c) => c.parentId === root.id);
-    const tops = (children.length > 0 ? children : [root])
-      .map((category) => ({ category, rows: buckets.get(category.id) ?? [] }))
-      .filter((top) => top.rows.length > 0);
-    if (tops.length > 0) groups.push({ root, categories: tops });
-  }
-  return groups;
+  return categories.flatMap((c) => groups.get(c.id) ?? []);
 }
 
 export interface LevelRange {
@@ -384,8 +389,7 @@ export function parseManagementLevel(stored: string | null): number {
 const EXPECTED_DOWNLOAD_BYTES = 19_000_000;
 
 /** 响应没有总大小，只能按平时的体积估算，所以每 5% 更新一次，到不了 100% */
-export const downloadPercent = (bytes: number) =>
-  Math.min(95, Math.floor((bytes / EXPECTED_DOWNLOAD_BYTES) * 20) * 5);
+export const downloadPercent = (bytes: number) => Math.min(95, Math.floor((bytes / EXPECTED_DOWNLOAD_BYTES) * 20) * 5);
 
 export function clampPlayerLevel(value: unknown): number {
   if (typeof value !== 'number' || !Number.isFinite(value)) return DEFAULT_PLAYER_LEVEL;

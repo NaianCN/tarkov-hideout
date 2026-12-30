@@ -1,6 +1,7 @@
-import { createContext, useContext, useEffect, useState, type ReactNode } from 'react';
+import { createContext, useContext, useLayoutEffect, useState, type ReactNode } from 'react';
 import {
   bestSell,
+  canListOnFlea,
   fleaAccess,
   isStale,
   isThin,
@@ -11,8 +12,26 @@ import {
 
 const PAGE_SIZE = 100;
 
+export const ViewContext = createContext('');
+const viewState = new Map<string, unknown>();
+
+// 仅在当前页面会话中保留各视图的排序、筛选和翻页位置。
+export function useViewState<T>(key: string, initial: T) {
+  const id = useContext(ViewContext) + ':' + key;
+  const state = useState<T>(() => (viewState.has(id) ? (viewState.get(id) as T) : initial));
+  const [value] = state;
+  useLayoutEffect(() => {
+    viewState.set(id, value);
+  }, [id, value]);
+  return state;
+}
+
 export const FavoritesContext = createContext<{
   favorites: Set<string>;
+  watch: Set<string>;
+  toggleWatch: (id: string) => void;
+  calculate: (item: MarketItem) => void;
+  needs: Map<string, number>;
   toggleFavorite: (id: string) => void;
 } | null>(null);
 
@@ -82,12 +101,14 @@ function FavoriteStar({ item }: { item: MarketItem }) {
 
 /** 表格的物品列：左边是收藏星标，其余部分点击展开详情 */
 export function ItemCell({ item, open, onToggle }: { item: MarketItem; open: boolean; onToggle: () => void }) {
+  const { needs } = useFavorites();
   return (
     <div className="market-item-cell">
       <FavoriteStar item={item} />
       <ExpandButton open={open} onToggle={onToggle}>
         <ItemName item={item} />
       </ExpandButton>
+      {needs.has(item.id) && <small className="need-count">缺 {needs.get(item.id)}</small>}
     </div>
   );
 }
@@ -111,7 +132,15 @@ export function FleaBadges({ item, fetchedAt }: { item: MarketItem; fetchedAt: s
 }
 
 /** 跳蚤价，等级不够时变暗并写明原因 */
-export function FleaPriceCell({ item, data, playerLevel }: { item: MarketItem; data: MarketData; playerLevel: number }) {
+export function FleaPriceCell({
+  item,
+  data,
+  playerLevel,
+}: {
+  item: MarketItem;
+  data: MarketData;
+  playerLevel: number;
+}) {
   const access = fleaAccess(item, playerLevel, data.fleaMinLevel);
   switch (access.kind) {
     case 'available':
@@ -144,13 +173,24 @@ export function ItemPriceDetail({
   data: MarketData;
   playerLevel: number;
 }) {
+  const { calculate, watch, toggleWatch } = useFavorites();
   const names = traderNames(data);
   const best = bestSell(item);
   const offers = [...item.sell].sort((a, b) => b.price - a.price);
   return (
     <div className="price-detail">
       <div>
-        <h3>跳蚤市场</h3>
+        <div className="detail-tools">
+          <h3>跳蚤市场</h3>
+          {canListOnFlea(item) && (
+            <button type="button" onClick={() => calculate(item)}>
+              计算手续费
+            </button>
+          )}
+          <button type="button" aria-pressed={watch.has(item.id)} onClick={() => toggleWatch(item.id)}>
+            {watch.has(item.id) ? '取消关注价格' : '关注价格'}
+          </button>
+        </div>
         {item.flea ? (
           <dl className="price-facts">
             <div>
@@ -268,10 +308,7 @@ export function SortSelect<K extends string>({
     <span className="sort-select">
       <label>
         排序
-        <select
-          value={sort.key}
-          onChange={(e) => onChange({ key: e.target.value as K, direction: sort.direction })}
-        >
+        <select value={sort.key} onChange={(e) => onChange({ key: e.target.value as K, direction: sort.direction })}>
           {options.map((option) => (
             <option key={option.key} value={option.key}>
               {option.label}
@@ -291,28 +328,24 @@ export function SortSelect<K extends string>({
 
 /** 条件变化时回到第一页 */
 export function usePaged<T>(rows: T[], resetKey: string) {
-  const [limit, setLimit] = useState(PAGE_SIZE);
-  useEffect(() => setLimit(PAGE_SIZE), [resetKey]);
+  const [page, setPage] = useViewState('page', { resetKey, limit: PAGE_SIZE });
+  const limit = page.resetKey === resetKey ? page.limit : PAGE_SIZE;
+  useLayoutEffect(() => {
+    if (page.resetKey !== resetKey) setPage({ resetKey, limit: PAGE_SIZE });
+  }, [page.resetKey, resetKey, setPage]);
   return {
     shown: rows.slice(0, limit),
-    more: rows.length > limit ? (
-      <button type="button" className="market-more" onClick={() => setLimit((n) => n + PAGE_SIZE)}>
-        再显示 {Math.min(PAGE_SIZE, rows.length - limit)} 个（还剩 {rows.length - limit} 个）
-      </button>
-    ) : null,
+    more:
+      rows.length > limit ? (
+        <button type="button" className="market-more" onClick={() => setPage({ resetKey, limit: limit + PAGE_SIZE })}>
+          再显示 {Math.min(PAGE_SIZE, rows.length - limit)} 个（还剩 {rows.length - limit} 个）
+        </button>
+      ) : null,
   };
 }
 
 /** 整行可点，真正的展开按钮放在名称列，键盘可以操作 */
-function ExpandButton({
-  open,
-  onToggle,
-  children,
-}: {
-  open: boolean;
-  onToggle: () => void;
-  children: ReactNode;
-}) {
+function ExpandButton({ open, onToggle, children }: { open: boolean; onToggle: () => void; children: ReactNode }) {
   return (
     <button
       type="button"

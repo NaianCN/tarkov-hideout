@@ -151,7 +151,12 @@ describe('单格价', () => {
       makeItem({ id: 'q1', categoryId: 'quest', flea: withFlea(1000), sell: [] }),
       makeItem({ id: 'none', categoryId: null, flea: withFlea(9000), sell: [] }),
     ];
-    const groups = categoryTops(categories, ladderRows(items, options));
+    const ranked = ladderRows(items, options);
+    const groups = categoryTops(categories, ranked);
+    expect(categoryTops(categories, ranked, 1, 1)[0].categories[0].rows.map(r => r.item.id)).toEqual(['t1']);
+    expect(categoryTops(categories, ranked, 2, 3)[0].categories.map(c => c.rows.map(r => r.item.id))).toEqual([
+      ['t1', 't3'], ['t2'],
+    ]);
     expect(
       groups.map((g) => [g.root.id, g.categories.map((c) => [c.category.id, c.rows.map((r) => r.item.id)])]),
     ).toEqual([
@@ -235,6 +240,15 @@ describe('上架手续费', () => {
     intelCenterLevel: 0,
     managementLevel: 0,
   };
+
+  it('各排行指标分别取价，过期跳蚤价不影响商人收购', () => {
+    const item = makeItem({ width: 2 });
+    const freshnessReference = '2026-11-07T00:00:00.000Z';
+    expect(ladderRows([item], { ...options, metric: 'flea' })[0].score).toBe(1000);
+    expect(ladderRows([item], { ...options, metric: 'net', listing })[0].score).toBe(listingNet(800, 1000, listing));
+    expect(ladderRows([item], { ...options, metric: 'flea', freshnessReference })).toEqual([]);
+    expect(ladderRows([item], { ...options, metric: 'sell', freshnessReference })[0].score).toBe(500);
+  });
 
   it('按公式计算，要价等于基础价时两项相等', () => {
     expect(listingFee(10000, 10000, listing)).toBe(1000);

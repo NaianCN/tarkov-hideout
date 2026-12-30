@@ -29,7 +29,7 @@ const intelCenter = hideout.stations.find((station) => station.slug === 'intelli
 // 切到别的子页再回来时保留选中的物品
 let rememberedItemId: string | null = null;
 
-function readManagementLevel() {
+export function readManagementLevel() {
   try {
     return parseManagementLevel(localStorage.getItem(FEE_SETTINGS_KEY));
   } catch {
@@ -47,12 +47,20 @@ const percent = (value: number) => `${(value * 100).toFixed(1).replace(/\.0$/, '
 /** 没有跳蚤价的物品从基础价开始填 */
 const startingUnitPrice = (item: MarketItem) => item.flea?.low ?? item.basePrice;
 
-export function FeeCalculator({ data, query }: { data: MarketData; query: string }) {
+export function FeeCalculator({
+  data,
+  query,
+  initialItem,
+}: {
+  data: MarketData;
+  query: string;
+  initialItem?: MarketItem;
+}) {
   const { progress } = useProgress();
   const { favorites } = useFavorites();
-  const [itemId, setItemId] = useState(rememberedItemId);
+  const [itemId, setItemId] = useState(initialItem?.id ?? rememberedItemId);
   const [priceText, setPriceText] = useState(() => {
-    const item = data.items.find((candidate) => candidate.id === rememberedItemId);
+    const item = initialItem ?? data.items.find((candidate) => candidate.id === rememberedItemId);
     return item ? String(startingUnitPrice(item)) : '';
   });
   const [countText, setCountText] = useState('1');
@@ -60,8 +68,8 @@ export function FeeCalculator({ data, query }: { data: MarketData; query: string
   const [managementLevel, setManagementLevel] = useState(readManagementLevel);
 
   useEffect(() => {
-    rememberedItemId = itemId;
-  }, [itemId]);
+    if (!initialItem) rememberedItemId = itemId;
+  }, [itemId, initialItem]);
 
   useEffect(() => {
     try {
@@ -74,10 +82,12 @@ export function FeeCalculator({ data, query }: { data: MarketData; query: string
   const searching = query.trim() !== '';
   const matches = useMemo(
     () =>
-      data.items
-        .filter((item) => (searching ? matchesQuery(item, query) : favorites.has(item.id)))
-        .sort(compareNames),
-    [data, query, searching, favorites],
+      initialItem
+        ? []
+        : data.items
+            .filter((item) => (searching ? matchesQuery(item, query) : favorites.has(item.id)))
+            .sort(compareNames),
+    [data, query, searching, favorites, initialItem],
   );
   const { shown, more } = usePaged(matches, query);
 
@@ -108,37 +118,39 @@ export function FeeCalculator({ data, query }: { data: MarketData; query: string
 
   return (
     <div className="fee-page">
-      <section className="fee-picker" aria-label="选择物品">
-        <h3>{searching ? `搜索结果（${matches.length}）` : '收藏的物品'}</h3>
-        {matches.length === 0 ? (
-          <p className="empty">{searching ? '没有符合的物品。' : '搜索物品，或收藏后在这里选。'}</p>
-        ) : (
-          <ul>
-            {shown.map((option) => {
-              const listable = canListOnFlea(option);
-              return (
-                <li key={option.id}>
-                  <button
-                    type="button"
-                    className="fee-option"
-                    aria-pressed={option.id === item?.id}
-                    disabled={!listable}
-                    onClick={() => select(option)}
-                  >
-                    <ItemName item={option} />
-                    {listable ? (
-                      <span className="price">{option.flea ? rub(option.flea.low) : '暂无挂单'}</span>
-                    ) : (
-                      <span className="price-none">跳蚤不可售</span>
-                    )}
-                  </button>
-                </li>
-              );
-            })}
-          </ul>
-        )}
-        {more}
-      </section>
+      {!initialItem && (
+        <section className="fee-picker" aria-label="选择物品">
+          <h3>{searching ? `搜索结果（${matches.length}）` : '收藏的物品'}</h3>
+          {matches.length === 0 ? (
+            <p className="empty">{searching ? '没有符合的物品。' : '搜索物品，或收藏后在这里选。'}</p>
+          ) : (
+            <ul>
+              {shown.map((option) => {
+                const listable = canListOnFlea(option);
+                return (
+                  <li key={option.id}>
+                    <button
+                      type="button"
+                      className="fee-option"
+                      aria-pressed={option.id === item?.id}
+                      disabled={!listable}
+                      onClick={() => select(option)}
+                    >
+                      <ItemName item={option} />
+                      {listable ? (
+                        <span className="price">{option.flea ? rub(option.flea.low) : '暂无挂单'}</span>
+                      ) : (
+                        <span className="price-none">跳蚤不可售</span>
+                      )}
+                    </button>
+                  </li>
+                );
+              })}
+            </ul>
+          )}
+          {more}
+        </section>
+      )}
 
       <section className="fee-calc" aria-label="手续费计算">
         {!item ? (
@@ -252,7 +264,9 @@ export function FeeCalculator({ data, query }: { data: MarketData; query: string
                   fleaPrice={fleaPrice}
                   onPick={(picked) => setPriceText(String(picked))}
                 />
-                <p className="market-note">横轴是上架{requireAll ? '总价' : '单价'}（对数），点曲线可选价。公式未计入耐久等物品状态。</p>
+                <p className="market-note">
+                  横轴是上架{requireAll ? '总价' : '单价'}（对数），点曲线可选价。公式未计入耐久等物品状态。
+                </p>
               </div>
             </div>
           </>

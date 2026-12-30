@@ -1,7 +1,8 @@
-import { lazy, Suspense, useEffect, useState } from 'react';
+import { lazy, Suspense, useEffect, useRef, useState } from 'react';
 import { BuildRoute } from './components/BuildRoute';
 import { ItemOverview } from './components/ItemOverview';
 import { StationDetail } from './components/StationDetail';
+import { ResponsivePanel } from './components/ResponsivePanel';
 import { StationGrid } from './components/StationGrid';
 import { Toolbar } from './components/Toolbar';
 import { TrackedItems } from './components/TrackedItems';
@@ -9,8 +10,8 @@ import { emptyFilters, type Filters } from './lib/filters';
 import { loadMarketPrices } from './lib/market-data';
 import { data, stationOrder, stationsById, useProgress, wasSaveCorrupted } from './store';
 
-export type View = 'stations' | 'items' | 'tracked' | 'route' | 'market';
-export type HideoutView = Exclude<View, 'market'>;
+export type View = 'stations' | 'items' | 'tracked' | 'route' | 'market' | 'favorites';
+export type HideoutView = Exclude<View, 'market' | 'favorites'>;
 
 const MARKET_HASH = '#market';
 const Market = lazy(async () => {
@@ -23,9 +24,47 @@ const Market = lazy(async () => {
 /** 左侧列表顶部吸附的切换按钮高度，与 styles.css 保持一致 */
 const RAIL_STICKY_HEIGHT = 44;
 
+function StorageReminder() {
+  const dialog = useRef<HTMLDialogElement>(null);
+  const key = 'tarkov-storage-reminder-v1';
+  useEffect(() => {
+    try {
+      if (sessionStorage.getItem(key)) return;
+    } catch {
+      // 禁用会话存储时仍显示提醒。
+    }
+    dialog.current?.showModal();
+  }, []);
+  return (
+    <dialog
+      className="storage-reminder"
+      ref={dialog}
+      aria-labelledby="storage-title"
+      aria-describedby="storage-message"
+      onClose={() => {
+        try {
+          sessionStorage.setItem(key, '1');
+        } catch {
+          /* 当前页面可继续使用 */
+        }
+      }}
+    >
+      <h2 id="storage-title">本地存储提醒</h2>
+      <p id="storage-message">数据仅保留到本设备本浏览器</p>
+      <form method="dialog">
+        <button className="primary" type="submit">
+          知道了
+        </button>
+      </form>
+    </dialog>
+  );
+}
+
 export function App() {
   // 市场是单独的页面，地址带 #market，刷新后还在市场
-  const [view, setView] = useState<View>(() => (window.location.hash === MARKET_HASH ? 'market' : 'stations'));
+  const [view, setView] = useState<View>(() =>
+    window.location.hash === '#favorites' ? 'favorites' : window.location.hash === MARKET_HASH ? 'market' : 'stations',
+  );
   const [lastHideoutView, setLastHideoutView] = useState<HideoutView>('stations');
   const [filters, setFilters] = useState<Filters>(emptyFilters);
   const [selectedId, setSelectedId] = useState(stationOrder[0].station.id);
@@ -43,13 +82,22 @@ export function App() {
 
   const switchView = (next: View) => {
     setView(next);
-    if (next !== 'market') setLastHideoutView(next);
-    window.history.replaceState(null, '', next === 'market' ? MARKET_HASH : window.location.pathname + window.location.search);
-    window.scrollTo(0, 0);
+    if (next !== 'market' && next !== 'favorites') setLastHideoutView(next);
+    window.history.replaceState(
+      null,
+      '',
+      next === 'favorites'
+        ? '#favorites'
+        : next === 'market'
+          ? MARKET_HASH
+          : window.location.pathname + window.location.search,
+    );
+    if (next !== 'market' && next !== 'favorites') window.scrollTo(0, 0);
   };
 
   // 从市场回到藏身处时回到离开前的视图
-  const switchPage = (page: 'hideout' | 'market') => switchView(page === 'market' ? 'market' : lastHideoutView);
+  const switchPage = (page: 'hideout' | 'market' | 'favorites') =>
+    switchView(page === 'hideout' ? lastHideoutView : page);
 
   const selectStation = (id: string) => {
     setSelectedId(id);
@@ -85,13 +133,24 @@ export function App() {
 
   return (
     <div className="app">
+      <StorageReminder />
       <Toolbar view={view} onView={switchView} onPage={switchPage} filters={filters} onFilters={setFilters} />
-      {wasSaveCorrupted() && (
-        <p className="banner">存档无法读取，已从空进度开始。可以“导入”之前导出的文件。</p>
-      )}
+      {wasSaveCorrupted() && <p className="banner">存档无法读取，已从空进度开始。可以“导入”之前导出的文件。</p>}
       {view === 'stations' ? (
         <main className="layout">
-          <StationGrid filters={filters} onFilters={setFilters} selectedId={selected.id} onSelect={selectStation} />
+          <ResponsivePanel label={`切换设施 · ${selected.name}`}>
+            {(close) => (
+              <StationGrid
+                filters={filters}
+                onFilters={setFilters}
+                selectedId={selected.id}
+                onSelect={(id) => {
+                  close();
+                  selectStation(id);
+                }}
+              />
+            )}
+          </ResponsivePanel>
           <StationDetail key={selected.id} station={selected} filters={filters} />
         </main>
       ) : view === 'items' ? (
@@ -109,7 +168,7 @@ export function App() {
       ) : (
         <main className="market">
           <Suspense fallback={<p className="market-status">正在加载 PVE 价格…</p>}>
-            <Market />
+            <Market personal={view === 'favorites'} />
           </Suspense>
         </main>
       )}
@@ -121,11 +180,14 @@ export function App() {
           </button>
         </div>
       )}
-      {view !== 'market' && (
+      {view !== 'market' && view !== 'favorites' && (
         <footer className="footer">
           <p>
-            数据和图片来自 <a href="https://tarkov.dev" target="_blank" rel="noreferrer">tarkov.dev</a>，抓取于{' '}
-            {data.fetchedAt}。游戏素材版权归 Battlestate Games 所有。
+            数据和图片来自{' '}
+            <a href="https://tarkov.dev" target="_blank" rel="noreferrer">
+              tarkov.dev
+            </a>
+            ，抓取于 {data.fetchedAt}。游戏素材版权归 Battlestate Games 所有。
           </p>
         </footer>
       )}
