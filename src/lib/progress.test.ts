@@ -28,6 +28,7 @@ import {
   summarizeItems,
   totals,
   unlockOrder,
+  upgradeReady,
   unmetStations,
   type HideoutData,
   type Requirement,
@@ -61,6 +62,36 @@ const medstation: Station = {
   levels: [makeLevel(1, [wire], [{ stationId: 'gen', level: 2 }])],
 };
 const stations = [generator, medstation];
+
+describe('物资备齐自动升级', () => {
+  it('只升已备齐的连续等级，前置达标后也推进等待中的设施', () => {
+    const order = [medstation, generator];
+    let p = setCount(emptyProgress(), 'med', 1, wire, 5);
+    p = setCount(p, 'gen', 2, wire, 5);
+    p = setCount(p, 'gen', 2, roubles, 399999);
+    expect(upgradeReady(p, order).levels).toEqual({});
+    p = upgradeReady(setCount(p, 'gen', 1, wire, 5), order);
+    expect(p.levels).toEqual({ gen: 1 });
+    expect(markLevel(p, order, generator, 2).levels).toEqual({ gen: 2, med: 1 });
+    p = upgradeReady(setCount(p, 'gen', 2, roubles, 400000), order);
+    expect(p.levels).toEqual({ gen: 2, med: 1 });
+  });
+
+  it('旧存档补升，手动降级后刷新保留原计数，重新填满再升级', () => {
+    const saved = setCount(emptyProgress(), 'gen', 1, wire, 5);
+    const upgraded = parseSave(saved, stations)!;
+    expect(upgraded.levels.gen).toBe(1);
+    const lowered = parseSave(markLevel(upgraded, stations, generator, 0), stations)!;
+    expect(lowered.levels.gen).toBe(0);
+    expect(getCount(lowered, 'gen', 1, wire)).toBe(5);
+    const partial = upgradeReady(setCount(lowered, 'gen', 1, wire, 4), stations);
+    expect(upgradeReady(setCount(partial, 'gen', 1, wire, 5), stations).levels.gen).toBe(1);
+  });
+
+  it('没有物资要求的等级仍需手动标记', () => {
+    expect(upgradeReady(emptyProgress(), [{ ...generator, levels: [makeLevel(1, [])] }]).levels).toEqual({});
+  });
+});
 
 describe('等级标记', () => {
   it('标记到某级，并限制在有效范围内', () => {

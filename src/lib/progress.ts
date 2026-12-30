@@ -41,8 +41,10 @@ export interface Progress {
   version: 1;
   /** 游戏版本，决定开局自带的设施等级 */
   edition: EditionId;
-  /** 设施 id -> 手动标记的等级，未出现表示未标记 */
+  /** 设施 id -> 已建等级，未出现表示未标记 */
   levels: Record<string, number>;
+  /** 手动降级时保留已填满的物资，直到再次修改该级。 */
+  pausedLevels?: Record<string, number>;
   /** reqKey -> 该阶段已有数量 */
   counts: Record<string, number>;
   /** 追踪中的设施 id，按加入先后排列 */
@@ -219,19 +221,46 @@ function cascadeDown(progress: Progress, stations: Station[], changedIds: string
   return result;
 }
 
+/** 只推进下一级。一次升级可能解锁已备齐的其他设施，直到没有新升级。 */
+export function upgradeReady(progress: Progress, stations: Station[]): Progress {
+  let result = progress;
+  const paused = { ...progress.pausedLevels };
+  let changed: boolean;
+  do {
+    changed = false;
+    for (const station of stations) {
+      const next = nextLevel(result, station);
+      const full = next && next.items.length > 0 &&
+        next.items.every((req) => getCount(result, station.id, next.level, req) === req.count);
+      if (!full || paused[station.id] !== next.level) delete paused[station.id];
+      if (!full || paused[station.id] || !canMark(result, station, next.level)) continue;
+      result = setLevel(result, station, next.level);
+      changed = true;
+    }
+  } while (changed);
+  if (!progress.pausedLevels) return result;
+  const updated = { ...result };
+  if (Object.keys(paused).length) updated.pausedLevels = paused;
+  else delete updated.pausedLevels;
+  return updated;
+}
+
 /** 标记等级：前置不满足或低于版本自带等级时不改动；降级时把依赖它的设施一并退回 */
 export function markLevel(progress: Progress, stations: Station[], station: Station, level: number): Progress {
   if (!canMark(progress, station, level)) return progress;
   const lowered = level < builtLevel(progress, station.id);
   const result = setLevel(progress, station, level);
-  return lowered ? cascadeDown(result, stations, [station.id]) : result;
+  if (!lowered) return upgradeReady(result, stations);
+  const next = nextLevel(result, station);
+  if (next) result.pausedLevels = { ...progress.pausedLevels, [station.id]: next.level };
+  return upgradeReady(cascadeDown(result, stations, [station.id]), stations);
 }
 
 /** 切换游戏版本：自带等级变低的设施退回，依赖它们的设施一并退回 */
 export function selectEdition(progress: Progress, stations: Station[], edition: EditionId): Progress {
   const result = { ...progress, edition };
   const lowered = stations.filter((s) => builtLevel(result, s.id) < builtLevel(progress, s.id)).map((s) => s.id);
-  return cascadeDown(result, stations, lowered);
+  return upgradeReady(cascadeDown(result, stations, lowered), stations);
 }
 
 /** 按设施 1 级的解锁先后排序，tier 从 1 开始连续编号 */
@@ -338,7 +367,7 @@ export function summarizeTracked(progress: Progress, stations: Station[]): ItemS
 /** 校验存档：丢弃未知设施、未知需求和无效数值，无法识别时返回 null */
 export function parseSave(raw: unknown, stations: Station[]): Progress | null {
   if (typeof raw !== 'object' || raw === null) return null;
-  const { version, edition, levels, counts, tracked } = raw as Record<string, unknown>;
+  const { version, edition, levels, counts, tracked, pausedLevels } = raw as Record<string, unknown>;
   if (version !== 1 || typeof levels !== 'object' || levels === null || typeof counts !== 'object' || counts === null) {
     return null;
   }
@@ -349,6 +378,10 @@ export function parseSave(raw: unknown, stations: Station[]): Progress | null {
     result.tracked = [...new Set(tracked)].filter((id): id is string => typeof id === 'string' && known.has(id));
   }
   for (const station of stations) {
+    if (pausedLevels && typeof pausedLevels === 'object') {
+      const paused = (pausedLevels as Record<string, unknown>)[station.id];
+      if (typeof paused === 'number') (result.pausedLevels ??= {})[station.id] = paused;
+    }
     const level = (levels as Record<string, unknown>)[station.id];
     if (typeof level === 'number' && Number.isFinite(level)) {
       Object.assign(result.levels, setLevel(result, station, level).levels);
@@ -363,5 +396,5 @@ export function parseSave(raw: unknown, stations: Station[]): Progress | null {
       }
     }
   }
-  return result;
+  return upgradeReady(result, stations);
 }

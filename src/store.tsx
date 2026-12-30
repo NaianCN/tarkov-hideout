@@ -10,6 +10,7 @@ import {
   setCount,
   toggleTracked,
   unlockOrder,
+  upgradeReady,
   type HideoutData,
   type Progress,
   type Requirement,
@@ -30,7 +31,7 @@ type Action =
 function reducer(state: Progress, action: Action): Progress {
   switch (action.type) {
     case 'count':
-      return setCount(state, action.stationId, action.level, action.req, action.value);
+      return upgradeReady(setCount(state, action.stationId, action.level, action.req, action.value), data.stations);
     case 'toggleTracked':
       return toggleTracked(state, action.stationId);
     case 'replace':
