@@ -66,3 +66,9 @@ npm run build
 ## 来源
 
 数据和图片来自 [tarkov.dev](https://tarkov.dev)。游戏素材版权归 Battlestate Games 所有，本项目与其无关。
+
+## 许可证
+
+本项目的原创代码与文档采用 [MIT + No Capture License（MITNC-1.1）](./LICENSE)，署名 © 2026 NaianCN。该许可允许查看源码，包含使用和再分发限制，未获 OSI 认证。
+
+游戏素材、第三方数据、字体及依赖库的权利归各自权利人所有，适用各自的许可或使用条款。
