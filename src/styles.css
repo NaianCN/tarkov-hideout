@@ -39,9 +39,20 @@ html {
 body {
   margin: 0;
   min-height: 100vh;
-  background: radial-gradient(130% 38% at 50% 100%, rgba(122, 44, 28, 0.3), transparent 72%) fixed var(--page);
+  isolation: isolate;
   color: var(--text);
   font: 15px/1.55 var(--serif);
+}
+
+/* 单独合成底部光晕，快速滚动时无需重绘整页背景。 */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  transform: translateZ(0);
+  background: radial-gradient(130% 38% at 50% 100%, rgba(122, 44, 28, 0.3), transparent 72%);
 }
 
 h1,
@@ -1672,9 +1683,32 @@ h1 small {
   white-space: nowrap;
 }
 
-.market-table-scroll th {
-  position: static;
+.sell-heading {
+  position: sticky;
+  top: var(--header-offset);
+  z-index: 2;
+  overflow: hidden;
+  background: var(--panel);
 }
+
+.sell-heading table { table-layout: fixed; }
+.sell-heading .market-table th { position: static; }
+.sell-heading .market-table th:first-child { top: 0; }
+
+/* 原表保留列名供读屏和自动列宽计算，排序列为箭头留出空间。 */
+.market-table.sell .sell-labels th {
+  position: static;
+  padding-block: 0;
+  border: 0;
+}
+
+.sell-labels span {
+  display: block;
+  height: 0;
+  overflow: hidden;
+}
+
+.sell-labels th:nth-child(-n+3) span { padding-right: 1.5em; }
 
 /* 商人列多，横向滚动时物品名留在左边 */
 .market-table.sell tbody tr {
